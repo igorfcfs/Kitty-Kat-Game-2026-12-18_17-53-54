@@ -1,0 +1,1017 @@
+fileFormatVersion: 2
+guid: ac6de6d5415692d4da2eb9d821f6b570
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6425733072722075129
+    second: Sprite sheet de chute voadora felina_0
+  - first:
+      213: -4474142826943191457
+    second: Sprite sheet de chute voadora felina_1
+  - first:
+      213: 6211913701390820193
+    second: Sprite sheet de chute voadora felina_2
+  - first:
+      213: 2738830847708372024
+    second: Sprite sheet de chute voadora felina_3
+  - first:
+      213: 2009395592201493002
+    second: Sprite sheet de chute voadora felina_4
+  - first:
+      213: 4783887896153475151
+    second: Sprite sheet de chute voadora felina_5
+  - first:
+      213: 8959340699938134603
+    second: Sprite sheet de chute voadora felina_6
+  - first:
+      213: 7583596012250168379
+    second: Sprite sheet de chute voadora felina_7
+  - first:
+      213: -1849599260958410139
+    second: Sprite sheet de chute voadora felina_8
+  - first:
+      213: -6509961226436059276
+    second: Sprite sheet de chute voadora felina_9
+  - first:
+      213: -8056175036605680409
+    second: Sprite sheet de chute voadora felina_10
+  - first:
+      213: -62217178942001406
+    second: Sprite sheet de chute voadora felina_11
+  - first:
+      213: -6045813691166643510
+    second: Sprite sheet de chute voadora felina_12
+  - first:
+      213: 8265081781274243485
+    second: Sprite sheet de chute voadora felina_13
+  - first:
+      213: 8503730889898723697
+    second: Sprite sheet de chute voadora felina_14
+  - first:
+      213: 8527194797976711108
+    second: Sprite sheet de chute voadora felina_15
+  - first:
+      213: -7236993419590489111
+    second: Sprite sheet de chute voadora felina_16
+  - first:
+      213: 7965358775367908218
+    second: Sprite sheet de chute voadora felina_17
+  - first:
+      213: -2673122219412323384
+    second: Sprite sheet de chute voadora felina_18
+  - first:
+      213: 4289173849388538006
+    second: Sprite sheet de chute voadora felina_19
+  - first:
+      213: -1438120085545507730
+    second: Sprite sheet de chute voadora felina_20
+  - first:
+      213: -7810779176151983022
+    second: Sprite sheet de chute voadora felina_21
+  - first:
+      213: -623813064724207596
+    second: Sprite sheet de chute voadora felina_22
+  - first:
+      213: -8082655888439371135
+    second: Sprite sheet de chute voadora felina_23
+  - first:
+      213: 4397205190009332892
+    second: Sprite sheet de chute voadora felina_24
+  - first:
+      213: 5019357715240371758
+    second: Sprite sheet de chute voadora felina_25
+  - first:
+      213: -950572354821639843
+    second: Sprite sheet de chute voadora felina_26
+  - first:
+      213: 8975019681948193022
+    second: Sprite sheet de chute voadora felina_27
+  - first:
+      213: -1245463238411266043
+    second: Sprite sheet de chute voadora felina_28
+  - first:
+      213: 2095542039358569953
+    second: Sprite sheet de chute voadora felina_29
+  - first:
+      213: -8397664630415788995
+    second: Sprite sheet de chute voadora felina_30
+  - first:
+      213: -244320033007303680
+    second: Sprite sheet de chute voadora felina_31
+  - first:
+      213: -7307569571932366737
+    second: Sprite sheet de chute voadora felina_32
+  - first:
+      213: -4415004489438773856
+    second: Sprite sheet de chute voadora felina_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 555
+        height: 1016
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702ebeab0d533d6a0800000000000000
+      internalID: -6425733072722075129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_1
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 503
+        width: 435
+        height: 521
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5660bdcdc6a8e1c0800000000000000
+      internalID: -4474142826943191457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_2
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 977
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16328ca6996253650800000000000000
+      internalID: 6211913701390820193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_3
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 485
+        width: 555
+        height: 539
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c1a812528420620800000000000000
+      internalID: 2738830847708372024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_4
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 975
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ad76615aec2eb10800000000000000
+      internalID: 2009395592201493002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_5
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 940
+        width: 15
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f48c48702b8c36240800000000000000
+      internalID: 4783887896153475151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_6
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 779
+        width: 59
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a1381e5e8f55c70800000000000000
+      internalID: 8959340699938134603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_7
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 799
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3c7d3eb4685e3960800000000000000
+      internalID: 7583596012250168379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_8
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 788
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56abfb19547e456e0800000000000000
+      internalID: -1849599260958410139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_9
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 721
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f56bc71c8f7a5a0800000000000000
+      internalID: -6509961226436059276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_10
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 695
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4bfb6dc77b23090800000000000000
+      internalID: -8056175036605680409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_11
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 661
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20f2c3e2ec5f22ff0800000000000000
+      internalID: -62217178942001406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_12
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 641
+        width: 16
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acaa1dfda74f81ca0800000000000000
+      internalID: -6045813691166643510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_13
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 582
+        width: 31
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d91776cf61873b270800000000000000
+      internalID: 8265081781274243485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_14
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 597
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1790eed8032530670800000000000000
+      internalID: 8503730889898723697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 557
+        width: 5
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cfe5ff5d7ea65670800000000000000
+      internalID: 8527194797976711108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_16
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 569
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb287ff3d8019b90800000000000000
+      internalID: -7236993419590489111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_17
+      rect:
+        serializedVersion: 2
+        x: 980
+        y: 551
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b385a9a93aa8e60800000000000000
+      internalID: 7965358775367908218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_18
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 523
+        width: 67
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c389b6118927ead0800000000000000
+      internalID: -2673122219412323384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_19
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 549
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698d2b814e4368b30800000000000000
+      internalID: 4289173849388538006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_20
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 541
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64a4b4d665ca0ce0800000000000000
+      internalID: -1438120085545507730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_21
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 429
+        width: 53
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25c517af8b98a9390800000000000000
+      internalID: -7810779176151983022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_22
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 0
+        width: 579
+        height: 514
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 418adde9255c757f0800000000000000
+      internalID: -623813064724207596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_23
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 499
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a1adf0b43a4df80800000000000000
+      internalID: -8082655888439371135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_24
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 499
+        width: 23
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c94a20ba2d2060d30800000000000000
+      internalID: 4397205190009332892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_25
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 501
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26c4819f3758a540800000000000000
+      internalID: 5019357715240371758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_26
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 484
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d51bc89ca73eec2f0800000000000000
+      internalID: -950572354821639843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_27
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 501
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef059aa59dcad8c70800000000000000
+      internalID: 8975019681948193022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_28
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 411
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50850bd88c937bee0800000000000000
+      internalID: -1245463238411266043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_29
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 0
+        width: 485
+        height: 498
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ed7dd3d16cd41d10800000000000000
+      internalID: 2095542039358569953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_30
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 301
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d347439e280857b80800000000000000
+      internalID: -8397664630415788995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_31
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 241
+        width: 21
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004861579300c9cf0800000000000000
+      internalID: -244320033007303680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_32
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 215
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f689485013c469a90800000000000000
+      internalID: -7307569571932366737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sprite sheet de chute voadora felina_33
+      rect:
+        serializedVersion: 2
+        x: 1480
+        y: 63
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad3f3dfec0cab2c0800000000000000
+      internalID: -4415004489438773856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sprite sheet de chute voadora felina_0: -6425733072722075129
+      Sprite sheet de chute voadora felina_1: -4474142826943191457
+      Sprite sheet de chute voadora felina_10: -8056175036605680409
+      Sprite sheet de chute voadora felina_11: -62217178942001406
+      Sprite sheet de chute voadora felina_12: -6045813691166643510
+      Sprite sheet de chute voadora felina_13: 8265081781274243485
+      Sprite sheet de chute voadora felina_14: 8503730889898723697
+      Sprite sheet de chute voadora felina_15: 8527194797976711108
+      Sprite sheet de chute voadora felina_16: -7236993419590489111
+      Sprite sheet de chute voadora felina_17: 7965358775367908218
+      Sprite sheet de chute voadora felina_18: -2673122219412323384
+      Sprite sheet de chute voadora felina_19: 4289173849388538006
+      Sprite sheet de chute voadora felina_2: 6211913701390820193
+      Sprite sheet de chute voadora felina_20: -1438120085545507730
+      Sprite sheet de chute voadora felina_21: -7810779176151983022
+      Sprite sheet de chute voadora felina_22: -623813064724207596
+      Sprite sheet de chute voadora felina_23: -8082655888439371135
+      Sprite sheet de chute voadora felina_24: 4397205190009332892
+      Sprite sheet de chute voadora felina_25: 5019357715240371758
+      Sprite sheet de chute voadora felina_26: -950572354821639843
+      Sprite sheet de chute voadora felina_27: 8975019681948193022
+      Sprite sheet de chute voadora felina_28: -1245463238411266043
+      Sprite sheet de chute voadora felina_29: 2095542039358569953
+      Sprite sheet de chute voadora felina_3: 2738830847708372024
+      Sprite sheet de chute voadora felina_30: -8397664630415788995
+      Sprite sheet de chute voadora felina_31: -244320033007303680
+      Sprite sheet de chute voadora felina_32: -7307569571932366737
+      Sprite sheet de chute voadora felina_33: -4415004489438773856
+      Sprite sheet de chute voadora felina_4: 2009395592201493002
+      Sprite sheet de chute voadora felina_5: 4783887896153475151
+      Sprite sheet de chute voadora felina_6: 8959340699938134603
+      Sprite sheet de chute voadora felina_7: 7583596012250168379
+      Sprite sheet de chute voadora felina_8: -1849599260958410139
+      Sprite sheet de chute voadora felina_9: -6509961226436059276
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

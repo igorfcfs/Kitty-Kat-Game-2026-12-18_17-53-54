@@ -712,11 +712,11 @@ PlayerSettings:
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
   enableDirectStorage: 1
-  cloudProjectId: 
+  cloudProjectId: 4cf41b75-7e3a-44ef-8edb-21fcb0cc71a9
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: 
-  organizationId: 
+  projectName: Kitty Kat Game
+  organizationId: igorfcfs
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
   hmiLoadingImage: {fileID: 0}

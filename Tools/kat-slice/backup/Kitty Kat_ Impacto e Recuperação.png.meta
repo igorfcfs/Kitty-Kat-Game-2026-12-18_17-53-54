@@ -1,0 +1,1823 @@
+fileFormatVersion: 2
+guid: 4db598298d977c745801fa8b1ee969ca
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1093372639439385401
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_0"
+  - first:
+      213: 2739554303103226978
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_1"
+  - first:
+      213: 7660920122785288265
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_2"
+  - first:
+      213: 3463729864628125435
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_3"
+  - first:
+      213: 3522304336090564437
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_4"
+  - first:
+      213: -6869123680864698628
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_5"
+  - first:
+      213: -7462718136797850970
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_6"
+  - first:
+      213: 1319382316078042363
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_7"
+  - first:
+      213: -6115838566277853674
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_8"
+  - first:
+      213: -2544106997450905789
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_9"
+  - first:
+      213: -3528966749155301739
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_10"
+  - first:
+      213: -1947282079710637807
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_11"
+  - first:
+      213: 2607775803188589568
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_12"
+  - first:
+      213: 2537846986009591490
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_13"
+  - first:
+      213: 7016859111631568448
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_14"
+  - first:
+      213: 8809740936606014197
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_15"
+  - first:
+      213: 4432457617131891307
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_16"
+  - first:
+      213: 1748800169088945185
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_17"
+  - first:
+      213: -7973531104476664623
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_18"
+  - first:
+      213: -5629243068408658183
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_19"
+  - first:
+      213: 7526749417187222668
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_20"
+  - first:
+      213: -2257631851261875220
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_21"
+  - first:
+      213: -6750256361177073807
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_22"
+  - first:
+      213: -4989822341886058781
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_23"
+  - first:
+      213: -2095742387493951898
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_24"
+  - first:
+      213: -6157466159801257618
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_25"
+  - first:
+      213: -5321390276260010865
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_26"
+  - first:
+      213: -8122497649264452360
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_27"
+  - first:
+      213: -7891224601296521136
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_28"
+  - first:
+      213: -7645433740978457912
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_29"
+  - first:
+      213: 8312869933314612828
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_30"
+  - first:
+      213: -2882446715374085078
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_31"
+  - first:
+      213: -3666373908459344933
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_32"
+  - first:
+      213: 7462106775720973183
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_33"
+  - first:
+      213: -7879541604012402052
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_34"
+  - first:
+      213: -3164070236422026967
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_35"
+  - first:
+      213: -4339488406630201205
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_36"
+  - first:
+      213: -5214395015247879767
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_37"
+  - first:
+      213: -1426699667324226940
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_38"
+  - first:
+      213: 2600226111660970048
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_39"
+  - first:
+      213: 4505398770395914153
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_40"
+  - first:
+      213: -5346077327792106265
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_41"
+  - first:
+      213: -2881314575139691581
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_42"
+  - first:
+      213: -8183918424741336691
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_43"
+  - first:
+      213: 8512284618832218002
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_44"
+  - first:
+      213: 804088543426382656
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_45"
+  - first:
+      213: -5422214167788565200
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_46"
+  - first:
+      213: -4115557652657316555
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_47"
+  - first:
+      213: 2997450050043844883
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_48"
+  - first:
+      213: 4137339170688748661
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_49"
+  - first:
+      213: 4984410566290118933
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_50"
+  - first:
+      213: -2252836199714194928
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_51"
+  - first:
+      213: -8592628352553532755
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_52"
+  - first:
+      213: 1558994682664400102
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_53"
+  - first:
+      213: 1593058552380779033
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_54"
+  - first:
+      213: 4721114703217628497
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_55"
+  - first:
+      213: -6523399164374261659
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_56"
+  - first:
+      213: 7391430370763606824
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_57"
+  - first:
+      213: -7740604291396169160
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_58"
+  - first:
+      213: 814923410976309576
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_59"
+  - first:
+      213: -9030057896561814631
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_60"
+  - first:
+      213: -102769551523851007
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_61"
+  - first:
+      213: 5197283431141803634
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_62"
+  - first:
+      213: 6193448618034035583
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_63"
+  - first:
+      213: -14077166760686994
+    second: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_64"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 513
+        width: 489
+        height: 509
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc851b906f83d0f0800000000000000
+      internalID: -1093372639439385401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_1"
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 935
+        width: 49
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2645c57bf1ad40620800000000000000
+      internalID: 2739554303103226978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_2"
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 518
+        width: 523
+        height: 505
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940524b234e015a60800000000000000
+      internalID: 7660920122785288265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_3"
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 972
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe3213d5f3a11030800000000000000
+      internalID: 3463729864628125435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_4"
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 963
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5570f77b12db1e030800000000000000
+      internalID: 3522304336090564437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_5"
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 461
+        width: 497
+        height: 548
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfef5db0868fba0a0800000000000000
+      internalID: -6869123680864698628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_6"
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 951
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a29c4dc4691f6890800000000000000
+      internalID: -7462718136797850970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_7"
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 905
+        width: 35
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc83c0e9336f4210800000000000000
+      internalID: 1319382316078042363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_8"
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 871
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ecf512a3d202ba0800000000000000
+      internalID: -6115838566277853674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_9"
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 831
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3476a524a2481bcd0800000000000000
+      internalID: -2544106997450905789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_10"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 805
+        width: 5
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596ee6c5077960fc0800000000000000
+      internalID: -3528966749155301739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_11"
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 753
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1111d51044dd9f4e0800000000000000
+      internalID: -1947282079710637807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_12"
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 767
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0043ae2c64ea03420800000000000000
+      internalID: 2607775803188589568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_13"
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 727
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ceb56f336e383320800000000000000
+      internalID: 2537846986009591490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_14"
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 733
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e33c36f24e06160800000000000000
+      internalID: 7016859111631568448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_15"
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 694
+        width: 45
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa5e91b4bc724a70800000000000000
+      internalID: 8809740936606014197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_16"
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 709
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6aee17f7b0438d30800000000000000
+      internalID: 4432457617131891307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_17"
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 691
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12c80bdfc7cf44810800000000000000
+      internalID: 1748800169088945185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_18"
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 709
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dce320c4b3585190800000000000000
+      internalID: -7973531104476664623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_19"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 630
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f60c291149e0e1b0800000000000000
+      internalID: -5629243068408658183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_20"
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 401
+        width: 237
+        height: 263
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c84a2dc67b2647860800000000000000
+      internalID: 7526749417187222668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_21"
+      rect:
+        serializedVersion: 2
+        x: 990
+        y: 583
+        width: 77
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cebadefeac74ba0e0800000000000000
+      internalID: -2257631851261875220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_22"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 497
+        height: 533
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17738399a954252a0800000000000000
+      internalID: -6750256361177073807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_23"
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 466
+        width: 37
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eed29b640790cab0800000000000000
+      internalID: -4989822341886058781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_24"
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 496
+        width: 39
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666a1bcf66d6ae2e0800000000000000
+      internalID: -2095742387493951898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_25"
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 481
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61be8cb6294c8aa0800000000000000
+      internalID: -6157466159801257618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_26"
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 0
+        width: 463
+        height: 525
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84ed48dcbf9626b0800000000000000
+      internalID: -5321390276260010865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_27"
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 0
+        width: 537
+        height: 517
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc95ae3c67174f80800000000000000
+      internalID: -8122497649264452360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_28"
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 484
+        width: 75
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058b5ecd80dbc7290800000000000000
+      internalID: -7891224601296521136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_29"
+      rect:
+        serializedVersion: 2
+        x: 1460
+        y: 449
+        width: 63
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c271331586f5e590800000000000000
+      internalID: -7645433740978457912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_30"
+      rect:
+        serializedVersion: 2
+        x: 1502
+        y: 505
+        width: 19
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5e1e3f292f3d5370800000000000000
+      internalID: 8312869933314612828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_31"
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 509
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2cd226fbfd7ff7d0800000000000000
+      internalID: -2882446715374085078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_32"
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 455
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb25840b5c6e1dc0800000000000000
+      internalID: -3666373908459344933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_33"
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 407
+        width: 35
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7352ea939abe8760800000000000000
+      internalID: 7462106775720973183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_34"
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 243
+        width: 59
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7adde3a8ae36a290800000000000000
+      internalID: -7879541604012402052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_35"
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 268
+        width: 75
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 929cda942e6f614d0800000000000000
+      internalID: -3164070236422026967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_36"
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 311
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8881e7294a07c3c0800000000000000
+      internalID: -4339488406630201205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_37"
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 243
+        width: 45
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a125955c5fb2a7b0800000000000000
+      internalID: -5214395015247879767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_38"
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 273
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482b8f72638533ce0800000000000000
+      internalID: -1426699667324226940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_39"
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 223
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0405f393fdbd51420800000000000000
+      internalID: 2600226111660970048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_40"
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 201
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af1ee0af44668e30800000000000000
+      internalID: 4505398770395914153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_41"
+      rect:
+        serializedVersion: 2
+        x: 986
+        y: 226
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e49e2fbefaeec5b0800000000000000
+      internalID: -5346077327792106265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_42"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 207
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3a4a6e8a38308d0800000000000000
+      internalID: -2881314575139691581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_43"
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 207
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d89a48e8d81ec6e80800000000000000
+      internalID: -8183918424741336691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_44"
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 198
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2970484c2c5b12670800000000000000
+      internalID: 8512284618832218002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_45"
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 129
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b04ee1542b82b00800000000000000
+      internalID: 804088543426382656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_46"
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 171
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d4fd841fc60c4b0800000000000000
+      internalID: -5422214167788565200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_47"
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 133
+        width: 25
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d58bcbe1a92e6c0800000000000000
+      internalID: -4115557652657316555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_48"
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 119
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31917d870f4199920800000000000000
+      internalID: 2997450050043844883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_49"
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 147
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c46302e08ca6930800000000000000
+      internalID: 4137339170688748661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_50"
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 111
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5191d62600f2c2540800000000000000
+      internalID: 4984410566290118933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_51"
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 159
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01af4e299615cb0e0800000000000000
+      internalID: -2252836199714194928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_52"
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 149
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2c81ff90ad0c880800000000000000
+      internalID: -8592628352553532755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_53"
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 70
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e43fea6769a2a510800000000000000
+      internalID: 1558994682664400102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_54"
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 2
+        width: 177
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91aed01205eab1610800000000000000
+      internalID: 1593058552380779033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_55"
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 63
+        width: 26
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155192d1fc4c48140800000000000000
+      internalID: 4721114703217628497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_56"
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 14
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 560646fb50b3875a0800000000000000
+      internalID: -6523399164374261659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_57"
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 7
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b066fb2c2a39660800000000000000
+      internalID: 7391430370763606824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_58"
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 33
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83297709869d39490800000000000000
+      internalID: -7740604291396169160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_59"
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 39
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841846e46803f4b00800000000000000
+      internalID: 814923410976309576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_60"
+      rect:
+        serializedVersion: 2
+        x: 992
+        y: 29
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 993d836bf2acea280800000000000000
+      internalID: -9030057896561814631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_61"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 21
+        width: 5
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105d1bb23a3e29ef0800000000000000
+      internalID: -102769551523851007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_62"
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 5
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2760b368eb5702840800000000000000
+      internalID: 5197283431141803634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_63"
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 14
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b7d8c24bc83f550800000000000000
+      internalID: 6193448618034035583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kitty Kat_ Impacto e Recupera\xE7\xE3o_64"
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 13
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6a09c334ecfdcff0800000000000000
+      internalID: -14077166760686994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_0": -1093372639439385401
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_1": 2739554303103226978
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_10": -3528966749155301739
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_11": -1947282079710637807
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_12": 2607775803188589568
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_13": 2537846986009591490
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_14": 7016859111631568448
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_15": 8809740936606014197
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_16": 4432457617131891307
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_17": 1748800169088945185
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_18": -7973531104476664623
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_19": -5629243068408658183
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_2": 7660920122785288265
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_20": 7526749417187222668
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_21": -2257631851261875220
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_22": -6750256361177073807
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_23": -4989822341886058781
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_24": -2095742387493951898
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_25": -6157466159801257618
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_26": -5321390276260010865
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_27": -8122497649264452360
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_28": -7891224601296521136
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_29": -7645433740978457912
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_3": 3463729864628125435
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_30": 8312869933314612828
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_31": -2882446715374085078
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_32": -3666373908459344933
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_33": 7462106775720973183
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_34": -7879541604012402052
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_35": -3164070236422026967
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_36": -4339488406630201205
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_37": -5214395015247879767
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_38": -1426699667324226940
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_39": 2600226111660970048
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_4": 3522304336090564437
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_40": 4505398770395914153
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_41": -5346077327792106265
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_42": -2881314575139691581
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_43": -8183918424741336691
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_44": 8512284618832218002
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_45": 804088543426382656
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_46": -5422214167788565200
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_47": -4115557652657316555
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_48": 2997450050043844883
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_49": 4137339170688748661
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_5": -6869123680864698628
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_50": 4984410566290118933
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_51": -2252836199714194928
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_52": -8592628352553532755
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_53": 1558994682664400102
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_54": 1593058552380779033
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_55": 4721114703217628497
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_56": -6523399164374261659
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_57": 7391430370763606824
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_58": -7740604291396169160
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_59": 814923410976309576
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_6": -7462718136797850970
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_60": -9030057896561814631
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_61": -102769551523851007
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_62": 5197283431141803634
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_63": 6193448618034035583
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_64": -14077166760686994
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_7": 1319382316078042363
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_8": -6115838566277853674
+      "Kitty Kat_ Impacto e Recupera\xE7\xE3o_9": -2544106997450905789
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
