@@ -6,7 +6,37 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
+    path: Assets/Scenes/Menus/00_Titulo.unity
+    guid: 807a6f838f3277c46940249c53a1ecb6
+  - enabled: 1
+    path: Assets/Scenes/Cutscenes/01_Prologo.unity
+    guid: b3afb2c25b07fcd41a089290cfe6ab82
+  - enabled: 1
+    path: Assets/Scenes/Menus/02_Mapa.unity
+    guid: 612872bab764e81409fdbdd7aa6f0e08
+  - enabled: 1
+    path: Assets/Scenes/Fases/03_Fase1_CamposDoRonrom.unity
+    guid: a3b92995780a1644692eada9299851b1
+  - enabled: 1
+    path: Assets/Scenes/Fases/04_Fase2_BosqueDosNovelos.unity
+    guid: e6a0140eb1c3a7c43952a0d2926e0667
+  - enabled: 1
+    path: Assets/Scenes/Fases/05_Fase3_NuvensDeAlgodaoDoce.unity
+    guid: 63b3f11641c86594e8e05aa0c5304baa
+  - enabled: 1
+    path: Assets/Scenes/Fases/06_Fase4_TelhadosDeNanquim.unity
+    guid: 157d69b5fcbe0e04ea2d814e3232c308
+  - enabled: 1
+    path: Assets/Scenes/Fases/07_Fase5_TorreGravatao.unity
+    guid: e923919483c16e2459b9f7af8bf88f14
+  - enabled: 1
+    path: Assets/Scenes/Fases/08_Fase6_SalaDaPresidencia.unity
+    guid: ab509e0d368725f4c92232714bf924da
+  - enabled: 1
+    path: Assets/Scenes/Cutscenes/09_Epilogo.unity
+    guid: eabace72d54626a428c6553141d6d112
+  - enabled: 1
+    path: Assets/Scenes/Menus/10_Creditos.unity
+    guid: ac80402363df24643ad652c5c889e4f3
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
