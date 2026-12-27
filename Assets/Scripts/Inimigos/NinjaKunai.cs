@@ -15,7 +15,7 @@ public class NinjaKunai : Inimigo
         ehNinja = true;
         vidaMaxima = 2;
         Vida = 2;
-        desenhoOlhaDireita = false;
+        desenhoOlhaDireita = true;
     }
 
     protected override void Comportamento()

@@ -17,6 +17,8 @@ public class Solido : MonoBehaviour
 
     public Tipo tipo = Tipo.Solido;
     public Vector2 tamanho = Vector2.one;
+    [Tooltip("Quanto o desenho passa da área de colisão: X = para cima (grama), Y = para baixo.")]
+    public Vector2 folgaDesenho;
 
     [Header("Comportamentos")]
     [Tooltip("Quica a Kat (marshmallow, cogumelo). 0 = não quica. 1.22 ≈ 1,5x a altura do pulo.")]
@@ -150,8 +152,24 @@ public class Solido : MonoBehaviour
     /// <summary>Mudou o tamanho no Inspector: o desenho (filho "Visual", modo Sliced/Tiled) acompanha.</summary>
     void OnValidate()
     {
-        var v = GetComponentInChildren<SpriteRenderer>(true);
-        if (v != null && v.drawMode != SpriteDrawMode.Simple && v.transform.localScale == Vector3.one) v.size = tamanho;
+        // o Unity não deixa mudar o tamanho do desenho dentro do OnValidate: faz logo em seguida
+        if (Application.isPlaying) return;
+        UnityEditor.EditorApplication.delayCall += () =>
+        {
+            if (this == null || Application.isPlaying) return;
+            var v = GetComponentInChildren<SpriteRenderer>(true);
+            if (v != null && v.drawMode != SpriteDrawMode.Simple && v.transform.localScale == Vector3.one) AjustarDesenho(v);
+        };
+    }
+
+    public void AjustarDesenho(SpriteRenderer v)
+    {
+        // só escreve o que mudou, para não marcar a cena como alterada à toa
+        var t = new Vector2(tamanho.x, Mathf.Max(0.05f, tamanho.y + folgaDesenho.x + folgaDesenho.y));
+        if (v.size != t) v.size = t;
+        var p = v.transform.localPosition;
+        p.y = (folgaDesenho.x - folgaDesenho.y) * 0.5f;
+        if (v.transform.localPosition != p) v.transform.localPosition = p;
     }
 
     void OnDrawGizmosSelected()

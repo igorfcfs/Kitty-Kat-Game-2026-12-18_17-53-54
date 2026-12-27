@@ -22,7 +22,7 @@ public class NinjaSombra : Inimigo
         vidaMaxima = 3;
         Vida = 3;
         aceitaSoco = false;
-        desenhoOlhaDireita = false;
+        desenhoOlhaDireita = true;
     }
 
     protected override void Start()

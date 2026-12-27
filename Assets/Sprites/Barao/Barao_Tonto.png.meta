@@ -1,0 +1,548 @@
+fileFormatVersion: 2
+guid: e019ad8e534234e63649b8977f016f60
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2003184408375418903
+    second: Barao_Tonto_00
+  - first:
+      213: -7734181412012206211
+    second: Barao_Tonto_01
+  - first:
+      213: 4100614997794734857
+    second: Barao_Tonto_02
+  - first:
+      213: -4382287004995171317
+    second: Barao_Tonto_03
+  - first:
+      213: 6057849374776253617
+    second: Barao_Tonto_04
+  - first:
+      213: -675663871771166701
+    second: Barao_Tonto_05
+  - first:
+      213: -2959077828512183867
+    second: Barao_Tonto_06
+  - first:
+      213: -5646458520271370342
+    second: Barao_Tonto_07
+  - first:
+      213: 8668309002780014355
+    second: Barao_Tonto_08
+  - first:
+      213: 1497711319156150727
+    second: Barao_Tonto_09
+  - first:
+      213: 5120435064506958930
+    second: Barao_Tonto_10
+  - first:
+      213: -5603273816458868717
+    second: Barao_Tonto_11
+  - first:
+      213: -5765431502942491383
+    second: Barao_Tonto_12
+  - first:
+      213: 7998459052204519257
+    second: Barao_Tonto_13
+  - first:
+      213: 6879866946121708134
+    second: Barao_Tonto_14
+  - first:
+      213: -3133906824638917703
+    second: Barao_Tonto_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 62.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Barao_Tonto_00
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1340
+        width: 368
+        height: 440
+      alignment: 9
+      pivot: {x: 0.47554, y: 0.02244}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 073a2bde5fcb04bdb2d7b83cd1c91dcf
+      internalID: 2003184408375418903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Tonto_01
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 1342
+        width: 373
+        height: 438
+      alignment: 9
+      pivot: {x: 0.47989, y: 0.02255}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d352c7d9924f0f707830af978e3df4ab
+      internalID: -7734181412012206211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Tonto_02
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 1339
+        width: 379
+        height: 441
+      alignment: 9
+      pivot: {x: 0.48549, y: 0.02239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c92d9b8b6978a502ba426513a5167b7b
+      internalID: 4100614997794734857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Tonto_03
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 1339
+        width: 383
+        height: 441
+      alignment: 9
+      pivot: {x: 0.49347, y: 0.02239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708e4d7a82ea311a593472e2b5feba71
+      internalID: -4382287004995171317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Tonto_04
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 897
+        width: 387
+        height: 438
+      alignment: 9
+      pivot: {x: 0.50129, y: 0.02255}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8551320d81788a8f97645236222859d8
+      internalID: 6057849374776253617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Tonto_05
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 894
+        width: 389
+        height: 441
+      alignment: 9
+      pivot: {x: 0.50900, y: 0.02239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c7eaf9a34e77df7ae91e78e00e2c2d
+      internalID: -675663871771166701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Tonto_06
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 894
+        width: 391
+        height: 441
+      alignment: 9
+      pivot: {x: 0.51662, y: 0.02239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4747fe71b84422f3841fe1df633daa09
+      internalID: -2959077828512183867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Tonto_07
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 897
+        width: 390
+        height: 438
+      alignment: 9
+      pivot: {x: 0.52308, y: 0.02255}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5738c6fccff4b1f6725eadd17098694d
+      internalID: -5646458520271370342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Tonto_08
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 450
+        width: 389
+        height: 440
+      alignment: 9
+      pivot: {x: 0.52699, y: 0.02244}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d05db477845f295c09f85e3f74b353
+      internalID: 8668309002780014355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Tonto_09
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 449
+        width: 387
+        height: 441
+      alignment: 9
+      pivot: {x: 0.52713, y: 0.02239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d86a4e51e3a94a75c07836eefaa70f
+      internalID: 1497711319156150727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Tonto_10
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 451
+        width: 382
+        height: 439
+      alignment: 9
+      pivot: {x: 0.52356, y: 0.02249}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2895d542c8d322fbd3e7c7dac305eabd
+      internalID: 5120435064506958930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Tonto_11
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 450
+        width: 375
+        height: 440
+      alignment: 9
+      pivot: {x: 0.51467, y: 0.02244}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143b4ae903ab03c5ba72ffd91ee5d71f
+      internalID: -5603273816458868717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Tonto_12
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 4
+        width: 369
+        height: 441
+      alignment: 9
+      pivot: {x: 0.50407, y: 0.02239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a43f1e2a5b4f1f41148ad04f15e1a32
+      internalID: -5765431502942491383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Tonto_13
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 5
+        width: 364
+        height: 440
+      alignment: 9
+      pivot: {x: 0.49176, y: 0.02244}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec2c87aa49ef13bec997dd7ef20f13b
+      internalID: 7998459052204519257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Tonto_14
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 6
+        width: 363
+        height: 439
+      alignment: 9
+      pivot: {x: 0.48209, y: 0.02249}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5b0a2244f5bb4bb7d80cf12c350eed
+      internalID: 6879866946121708134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Tonto_15
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 4
+        width: 365
+        height: 441
+      alignment: 9
+      pivot: {x: 0.47671, y: 0.02239}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c06e2470bde9a3d6abc08ef5e8f9b12
+      internalID: -3133906824638917703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Barao_Tonto_00: 2003184408375418903
+      Barao_Tonto_01: -7734181412012206211
+      Barao_Tonto_02: 4100614997794734857
+      Barao_Tonto_03: -4382287004995171317
+      Barao_Tonto_04: 6057849374776253617
+      Barao_Tonto_05: -675663871771166701
+      Barao_Tonto_06: -2959077828512183867
+      Barao_Tonto_07: -5646458520271370342
+      Barao_Tonto_08: 8668309002780014355
+      Barao_Tonto_09: 1497711319156150727
+      Barao_Tonto_10: 5120435064506958930
+      Barao_Tonto_11: -5603273816458868717
+      Barao_Tonto_12: -5765431502942491383
+      Barao_Tonto_13: 7998459052204519257
+      Barao_Tonto_14: 6879866946121708134
+      Barao_Tonto_15: -3133906824638917703
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

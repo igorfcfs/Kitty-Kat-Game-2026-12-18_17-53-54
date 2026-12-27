@@ -1,0 +1,470 @@
+fileFormatVersion: 2
+guid: 348ea5b3e929e88b1679a151594038a8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6946897399169797725
+    second: Barao_CadeiraVira_00
+  - first:
+      213: -8546102772434199174
+    second: Barao_CadeiraVira_01
+  - first:
+      213: -475168190535914557
+    second: Barao_CadeiraVira_02
+  - first:
+      213: 4965215589822826063
+    second: Barao_CadeiraVira_03
+  - first:
+      213: 3170035935815143313
+    second: Barao_CadeiraVira_04
+  - first:
+      213: -5494178910656839769
+    second: Barao_CadeiraVira_05
+  - first:
+      213: 8047525778601817750
+    second: Barao_CadeiraVira_06
+  - first:
+      213: 185527579027699923
+    second: Barao_CadeiraVira_07
+  - first:
+      213: 5490941314056689345
+    second: Barao_CadeiraVira_08
+  - first:
+      213: 5478770667084662144
+    second: Barao_CadeiraVira_09
+  - first:
+      213: -5329007404368827794
+    second: Barao_CadeiraVira_10
+  - first:
+      213: -3331627875176270596
+    second: Barao_CadeiraVira_11
+  - first:
+      213: -3151149709126401025
+    second: Barao_CadeiraVira_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 62.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Barao_CadeiraVira_00
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 809
+        width: 342
+        height: 375
+      alignment: 9
+      pivot: {x: 0.48684, y: 0.02560}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6bd5adfa36cdebebb0cb6fd51810449
+      internalID: -6946897399169797725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_CadeiraVira_01
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 810
+        width: 361
+        height: 374
+      alignment: 9
+      pivot: {x: 0.49723, y: 0.02299}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a8fa2d026c18ce45d192abbad056b04
+      internalID: -8546102772434199174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_CadeiraVira_02
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 809
+        width: 367
+        height: 375
+      alignment: 9
+      pivot: {x: 0.49728, y: 0.02027}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 512ed4d39216827fe864d703cd03aa0b
+      internalID: -475168190535914557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_CadeiraVira_03
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 806
+        width: 351
+        height: 378
+      alignment: 9
+      pivot: {x: 0.50000, y: 0.02011}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a72dd4aa36c406b2a5cfdaa231ac5708
+      internalID: 4965215589822826063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_CadeiraVira_04
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 420
+        width: 319
+        height: 382
+      alignment: 9
+      pivot: {x: 0.49687, y: 0.02251}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57ef54b9e2142a2c8e84c427abcb1fa
+      internalID: 3170035935815143313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_CadeiraVira_05
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 416
+        width: 274
+        height: 386
+      alignment: 9
+      pivot: {x: 0.47628, y: 0.02487}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f5b2132333a42ee4bd11fc368ea2d3
+      internalID: -5494178910656839769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_CadeiraVira_06
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 414
+        width: 225
+        height: 388
+      alignment: 9
+      pivot: {x: 0.45556, y: 0.02216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 725b7da3922102e5ca996b5d1f1efce0
+      internalID: 8047525778601817750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_CadeiraVira_07
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 412
+        width: 274
+        height: 390
+      alignment: 9
+      pivot: {x: 0.47628, y: 0.01949}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e0d6dca7a14b299f68177b298209fcf
+      internalID: 185527579027699923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_CadeiraVira_08
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 409
+        width: 319
+        height: 393
+      alignment: 9
+      pivot: {x: 0.49687, y: 0.01934}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de9af38d027b52633bf37709e2cb3fa3
+      internalID: 5490941314056689345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_CadeiraVira_09
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 10
+        width: 351
+        height: 395
+      alignment: 9
+      pivot: {x: 0.50000, y: 0.02177}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c17ce463024f8fa4d83d49e041b3d3ba
+      internalID: 5478770667084662144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_CadeiraVira_10
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 7
+        width: 367
+        height: 398
+      alignment: 9
+      pivot: {x: 0.49728, y: 0.02412}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c367a72a41e48249d051d2bbec471dc6
+      internalID: -5329007404368827794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_CadeiraVira_11
+      rect:
+        serializedVersion: 2
+        x: 730
+        y: 8
+        width: 361
+        height: 397
+      alignment: 9
+      pivot: {x: 0.49723, y: 0.02166}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e28528ea2123e20f7cc6b46b5e8b31
+      internalID: -3331627875176270596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_CadeiraVira_12
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 10
+        width: 342
+        height: 395
+      alignment: 9
+      pivot: {x: 0.48684, y: 0.01671}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd3d67858c91cebf0cb4c615eb53d54
+      internalID: -3151149709126401025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Barao_CadeiraVira_00: -6946897399169797725
+      Barao_CadeiraVira_01: -8546102772434199174
+      Barao_CadeiraVira_02: -475168190535914557
+      Barao_CadeiraVira_03: 4965215589822826063
+      Barao_CadeiraVira_04: 3170035935815143313
+      Barao_CadeiraVira_05: -5494178910656839769
+      Barao_CadeiraVira_06: 8047525778601817750
+      Barao_CadeiraVira_07: 185527579027699923
+      Barao_CadeiraVira_08: 5490941314056689345
+      Barao_CadeiraVira_09: 5478770667084662144
+      Barao_CadeiraVira_10: -5329007404368827794
+      Barao_CadeiraVira_11: -3331627875176270596
+      Barao_CadeiraVira_12: -3151149709126401025
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

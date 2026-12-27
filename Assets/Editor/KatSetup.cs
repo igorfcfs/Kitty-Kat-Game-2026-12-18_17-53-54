@@ -34,34 +34,6 @@ public static class KatSetup
     const string DeadSheet = "Sequência de Queda da Gatinha Fofa.png";
     const string AmorSheet = "Cartela de Amor do Gatinho Fofo.png";
 
-    // Arte provisória com o pivô nos pés (personagens e objetos de chão). O resto fica centralizado.
-    static readonly HashSet<string> PivoNaBase = new HashSet<string>
-    {
-        "ninja_vermelho", "ninja_azul", "ninja_roxo", "ninja_vergonha", "sombrinha", "mestra", "mestra_clone",
-        "vovo", "pipoca", "pipoca_triste", "gatinho", "lenhador", "grudinho_cola", "ratobo", "ratobo_sem_capacete",
-        "corvo", "pombo", "cao", "cao_tonto", "robo", "barao", "checkpoint", "checkpoint_on", "placa"
-    };
-
-    // Plataformas: esticadas em 9 fatias (Sliced).
-    static readonly Dictionary<string, Vector4> Bordas = new Dictionary<string, Vector4>
-    {
-        { "chao_campos", new Vector4(40, 40, 40, 44) }, { "chao_bosque", new Vector4(40, 40, 40, 44) },
-        { "chao_telhado", new Vector4(40, 40, 40, 44) }, { "chao_torre", new Vector4(40, 40, 40, 44) },
-        { "chao_escritorio", new Vector4(40, 40, 40, 44) }, { "arquivo", new Vector4(30, 30, 30, 30) },
-        { "nuvem", new Vector4(44, 30, 44, 50) }, { "nuvem_azul", new Vector4(44, 30, 44, 50) },
-        { "nuvem_cinza", new Vector4(44, 30, 44, 50) }, { "marshmallow", new Vector4(44, 30, 44, 50) },
-        { "galho", new Vector4(30, 18, 30, 18) }, { "varal", new Vector4(30, 18, 30, 18) },
-        { "prateleira", new Vector4(30, 18, 30, 18) }, { "nuvem_fina", new Vector4(30, 18, 30, 18) },
-        { "esteira", new Vector4(30, 18, 30, 18) }, { "elevador", new Vector4(30, 18, 30, 18) },
-    };
-
-    // Interface: 9 fatias para os painéis e botões esticarem sem deformar os cantos (ppu 100).
-    static readonly Dictionary<string, Vector4> BordasUI = new Dictionary<string, Vector4>
-    {
-        { "ui_painel", new Vector4(48, 48, 48, 48) }, { "ui_botao", new Vector4(50, 50, 50, 50) },
-        { "ui_botao_foco", new Vector4(50, 50, 50, 50) }, { "ui_balao", new Vector4(40, 40, 40, 40) },
-    };
-
     static KatSetup()
     {
         EditorApplication.delayCall += () =>
@@ -236,6 +208,7 @@ public static class KatSetup
 
     // ------------------------------------------------------------------ arte provisória
 
+    /// <summary>Tamanho, pivô e bordas de cada imagem ficam em ArtePintada.cs.</summary>
     static void ImportarArte()
     {
         if (!AssetDatabase.IsValidFolder(ProvDir.TrimEnd('/')))
@@ -243,51 +216,7 @@ public static class KatSetup
             Debug.LogError("[KatSetup] Pasta " + ProvDir + " não encontrada.");
             return;
         }
-        foreach (var guid in AssetDatabase.FindAssets("t:Texture2D", new[] { ProvDir.TrimEnd('/') }))
-        {
-            string path = AssetDatabase.GUIDToAssetPath(guid);
-            string nome = Path.GetFileNameWithoutExtension(path);
-            var imp = AssetImporter.GetAtPath(path) as TextureImporter;
-            if (imp == null) continue;
-            bool borda = Bordas.TryGetValue(nome, out var b);
-            bool bordaUI = BordasUI.TryGetValue(nome, out var bu);
-            imp.textureType = TextureImporterType.Sprite;
-            imp.spriteImportMode = SpriteImportMode.Single;
-            imp.spritePixelsPerUnit = borda ? 128f : 100f;
-            imp.alphaIsTransparency = true;
-            imp.mipmapEnabled = false;
-            imp.textureCompression = TextureImporterCompression.Uncompressed;
-            imp.maxTextureSize = 2048;
-            imp.wrapMode = TextureWrapMode.Clamp;
-            var s = new TextureImporterSettings();
-            imp.ReadTextureSettings(s);
-            s.spriteAlignment = (int)(PivoNaBase.Contains(nome) ? SpriteAlignment.BottomCenter : SpriteAlignment.Center);
-            s.spriteMeshType = borda || bordaUI ? SpriteMeshType.FullRect : SpriteMeshType.Tight;
-            if (borda) s.spriteBorder = b;
-            if (bordaUI) s.spriteBorder = bu;
-            imp.SetTextureSettings(s);
-            imp.SaveAndReimport();
-        }
-
-        // arte do cenário que já existia
-        ConfigurarSimples(CenarioDir + "Estrela.png", SpriteAlignment.Center);
-        ConfigurarSimples(CenarioDir + "Coracao.png", SpriteAlignment.Center);
-        ConfigurarSimples(CenarioDir + "Inimigo.png", SpriteAlignment.BottomCenter);
-    }
-
-    static void ConfigurarSimples(string path, SpriteAlignment a)
-    {
-        var imp = AssetImporter.GetAtPath(path) as TextureImporter;
-        if (imp == null) return;
-        imp.textureType = TextureImporterType.Sprite;
-        imp.spriteImportMode = SpriteImportMode.Single;
-        imp.alphaIsTransparency = true;
-        imp.mipmapEnabled = false;
-        var s = new TextureImporterSettings();
-        imp.ReadTextureSettings(s);
-        s.spriteAlignment = (int)a;
-        imp.SetTextureSettings(s);
-        imp.SaveAndReimport();
+        ArtePintada.Importar();
     }
 
     static KatArt CriarKatArt()

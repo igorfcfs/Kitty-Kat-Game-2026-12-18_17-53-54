@@ -456,7 +456,7 @@ public static class PlantaDasFases
         c.Bloco(18.3f, 19.8f, 2.6f, 0f, "arquivo");
         var caixa = c.Deco("caixa_vidro", 10f, 4.2f, 2f, 0f, -6);
         caixa.name = "Caixa de vidro";
-        var novelo = c.Deco("novelo", 10f, 4.8f, 1.1f, 0f, -7);
+        var novelo = c.Deco("novelo", 10f, 4.3f, 1.1f, 0f, -7);
         novelo.name = "Novelo Arco-Íris";
 
         var barao = c.Chefe<ChefeBarao>("BaraoGravatao", new Vector3(16f, 0f, 0f));

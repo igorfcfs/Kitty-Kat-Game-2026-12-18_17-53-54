@@ -1,0 +1,340 @@
+fileFormatVersion: 2
+guid: 20954d4294483d3d7876d3b9eafc4b63
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3841602196804262202
+    second: Barao_Pular_00
+  - first:
+      213: -8042791295317834100
+    second: Barao_Pular_01
+  - first:
+      213: 5500916912941440327
+    second: Barao_Pular_02
+  - first:
+      213: -44366665320549638
+    second: Barao_Pular_03
+  - first:
+      213: 8884475671526418194
+    second: Barao_Pular_04
+  - first:
+      213: -5842808565163534000
+    second: Barao_Pular_05
+  - first:
+      213: -6471370701954999210
+    second: Barao_Pular_06
+  - first:
+      213: -4023066759282249565
+    second: Barao_Pular_07
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 62.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Barao_Pular_00
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 525
+        width: 428
+        height: 355
+      alignment: 9
+      pivot: {x: 0.53738, y: 0.02500}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32503481b106a56d931310118aee1ff6
+      internalID: 3841602196804262202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Pular_01
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 558
+        width: 418
+        height: 322
+      alignment: 9
+      pivot: {x: 0.50478, y: 0.02446}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f4f3b240a2cdaf970b4c9668d6c335b
+      internalID: -8042791295317834100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Pular_02
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 436
+        width: 363
+        height: 444
+      alignment: 9
+      pivot: {x: 0.47934, y: 0.06053}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20dbf15033cc7021b481bedf834cd4f8
+      internalID: 5500916912941440327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Pular_03
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 465
+        width: 367
+        height: 415
+      alignment: 9
+      pivot: {x: 0.47411, y: 0.02861}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53207dab6fc63751d687121f8342d759
+      internalID: -44366665320549638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Pular_04
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 35
+        width: 345
+        height: 397
+      alignment: 9
+      pivot: {x: 0.48696, y: 0.00724}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e98ff3ac2e7d0df0b9da141f5bb98b0
+      internalID: 8884475671526418194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Pular_05
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 5
+        width: 325
+        height: 427
+      alignment: 9
+      pivot: {x: 0.48615, y: 0.03015}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cc76d516f69c5343bd1c63d6cff6c0d
+      internalID: -5842808565163534000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Pular_06
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 121
+        width: 460
+        height: 311
+      alignment: 9
+      pivot: {x: 0.51739, y: 0.02532}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d97f021d5d548e4684815ed7c077b499
+      internalID: -6471370701954999210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Pular_07
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 63
+        width: 421
+        height: 369
+      alignment: 9
+      pivot: {x: 0.52257, y: 0.02405}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33baa946b81b0589161b8aec6435fdfb
+      internalID: -4023066759282249565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Barao_Pular_00: 3841602196804262202
+      Barao_Pular_01: -8042791295317834100
+      Barao_Pular_02: 5500916912941440327
+      Barao_Pular_03: -44366665320549638
+      Barao_Pular_04: 8884475671526418194
+      Barao_Pular_05: -5842808565163534000
+      Barao_Pular_06: -6471370701954999210
+      Barao_Pular_07: -4023066759282249565
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

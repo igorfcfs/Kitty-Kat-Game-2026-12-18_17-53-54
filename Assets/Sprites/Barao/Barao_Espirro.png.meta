@@ -1,0 +1,704 @@
+fileFormatVersion: 2
+guid: 3d2aa293da94bc654ad8303dbacc2f6d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 625349281932351664
+    second: Barao_Espirro_00
+  - first:
+      213: 5467776460983902051
+    second: Barao_Espirro_01
+  - first:
+      213: -8049697657324272611
+    second: Barao_Espirro_02
+  - first:
+      213: -6316933635949680808
+    second: Barao_Espirro_03
+  - first:
+      213: 5650275501833473033
+    second: Barao_Espirro_04
+  - first:
+      213: -6894930723049039894
+    second: Barao_Espirro_05
+  - first:
+      213: 3335120787293289196
+    second: Barao_Espirro_06
+  - first:
+      213: 340589459515151716
+    second: Barao_Espirro_07
+  - first:
+      213: -1314970363466506894
+    second: Barao_Espirro_08
+  - first:
+      213: -4836341464230676515
+    second: Barao_Espirro_09
+  - first:
+      213: 8990317344788398689
+    second: Barao_Espirro_10
+  - first:
+      213: 2737702826660408344
+    second: Barao_Espirro_11
+  - first:
+      213: 8365535867261370174
+    second: Barao_Espirro_12
+  - first:
+      213: -8534264671915600297
+    second: Barao_Espirro_13
+  - first:
+      213: -6638216274666838648
+    second: Barao_Espirro_14
+  - first:
+      213: -1645870495378248217
+    second: Barao_Espirro_15
+  - first:
+      213: -8522949377897908750
+    second: Barao_Espirro_16
+  - first:
+      213: 4237318262889568190
+    second: Barao_Espirro_17
+  - first:
+      213: 4959606898733549231
+    second: Barao_Espirro_18
+  - first:
+      213: -3260481844399248678
+    second: Barao_Espirro_19
+  - first:
+      213: 5981689573682740466
+    second: Barao_Espirro_20
+  - first:
+      213: 3286319881292412478
+    second: Barao_Espirro_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 62.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Barao_Espirro_00
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 3275
+        width: 349
+        height: 401
+      alignment: 9
+      pivot: {x: 0.46132, y: 0.02463}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53885c6f0f8a7c173ad45a42c179e1dd
+      internalID: 625349281932351664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Espirro_01
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 3272
+        width: 353
+        height: 404
+      alignment: 9
+      pivot: {x: 0.46176, y: 0.02444}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 292a1bb8a9433e846696bd06226f479b
+      internalID: 5467776460983902051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Espirro_02
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 3267
+        width: 361
+        height: 409
+      alignment: 9
+      pivot: {x: 0.46814, y: 0.02414}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c39f3d724bc20715bcb7c38884c5bc
+      internalID: -8049697657324272611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Espirro_03
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 2850
+        width: 368
+        height: 413
+      alignment: 9
+      pivot: {x: 0.47554, y: 0.02391}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f3eba5347012672de6ab4021091e872
+      internalID: -6316933635949680808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Espirro_04
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 2849
+        width: 371
+        height: 414
+      alignment: 9
+      pivot: {x: 0.47709, y: 0.02385}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf4e076d777febb72ef1561791ab1916
+      internalID: 5650275501833473033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Espirro_05
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 2846
+        width: 370
+        height: 417
+      alignment: 9
+      pivot: {x: 0.47568, y: 0.02368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120e39a62b7caf0b7093e97213a52852
+      internalID: -6894930723049039894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Espirro_06
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 2419
+        width: 369
+        height: 423
+      alignment: 9
+      pivot: {x: 0.47696, y: 0.02335}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d2a4afbbe7120c8c51e6358ae638eb
+      internalID: 3335120787293289196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Espirro_07
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 2415
+        width: 369
+        height: 427
+      alignment: 9
+      pivot: {x: 0.47696, y: 0.02313}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428bfeb679cace1a1ddb27b67b8a71be
+      internalID: 340589459515151716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Espirro_08
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 2411
+        width: 367
+        height: 431
+      alignment: 9
+      pivot: {x: 0.47684, y: 0.02291}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 238022772cdcf014c4ca25449276d30e
+      internalID: -1314970363466506894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Espirro_09
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1975
+        width: 368
+        height: 432
+      alignment: 9
+      pivot: {x: 0.47554, y: 0.02286}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d609c24121d5c60e7ae5f1103052eafc
+      internalID: -4836341464230676515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Espirro_10
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 1974
+        width: 371
+        height: 433
+      alignment: 9
+      pivot: {x: 0.46631, y: 0.02281}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a736bbb3db6922570f348f9b1cf26d
+      internalID: 8990317344788398689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Espirro_11
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 1973
+        width: 373
+        height: 434
+      alignment: 9
+      pivot: {x: 0.46649, y: 0.02275}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e880c2c5763f5c20ad332ab44f4f8c97
+      internalID: 2737702826660408344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Espirro_12
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1611
+        width: 387
+        height: 358
+      alignment: 9
+      pivot: {x: 0.55814, y: 0.02479}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844b4cc997cc4d8983f4ea73c3bc581f
+      internalID: 8365535867261370174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Espirro_13
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 1608
+        width: 384
+        height: 361
+      alignment: 9
+      pivot: {x: 0.55469, y: 0.02458}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f7bfe1f99053f8f7563b9c65e810efc
+      internalID: -8534264671915600297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Espirro_14
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1231
+        width: 426
+        height: 373
+      alignment: 9
+      pivot: {x: 0.58920, y: 0.02379}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8554c6096ccf2ae9612ed845fef04a1
+      internalID: -6638216274666838648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Espirro_15
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 1228
+        width: 465
+        height: 376
+      alignment: 9
+      pivot: {x: 0.61720, y: 0.02626}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64e1d8983bd15271a7bdd0d45b862d20
+      internalID: -1645870495378248217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Espirro_16
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 847
+        width: 508
+        height: 377
+      alignment: 9
+      pivot: {x: 0.63780, y: 0.02619}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe7ef5ab47e46c7f48758522c4a0c41
+      internalID: -8522949377897908750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Espirro_17
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 839
+        width: 549
+        height: 385
+      alignment: 9
+      pivot: {x: 0.65574, y: 0.02565}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a8564ac21a06ea1ed1062ce086e9fa7
+      internalID: 4237318262889568190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Espirro_18
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 444
+        width: 578
+        height: 391
+      alignment: 9
+      pivot: {x: 0.66955, y: 0.02526}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b21960fef15e241718d87cba41e09698
+      internalID: 4959606898733549231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Espirro_19
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 441
+        width: 466
+        height: 394
+      alignment: 9
+      pivot: {x: 0.59227, y: 0.02506}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15e7a7a7b493ed68bf303640ca5632dd
+      internalID: -3260481844399248678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Espirro_20
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 38
+        width: 497
+        height: 399
+      alignment: 9
+      pivot: {x: 0.61972, y: 0.02475}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf6e348bba4b992756a88e918096a32
+      internalID: 5981689573682740466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Espirro_21
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 7
+        width: 529
+        height: 430
+      alignment: 9
+      pivot: {x: 0.64461, y: 0.09041}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6ce3187467eeb098a0975875cf49ff6
+      internalID: 3286319881292412478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Barao_Espirro_00: 625349281932351664
+      Barao_Espirro_01: 5467776460983902051
+      Barao_Espirro_02: -8049697657324272611
+      Barao_Espirro_03: -6316933635949680808
+      Barao_Espirro_04: 5650275501833473033
+      Barao_Espirro_05: -6894930723049039894
+      Barao_Espirro_06: 3335120787293289196
+      Barao_Espirro_07: 340589459515151716
+      Barao_Espirro_08: -1314970363466506894
+      Barao_Espirro_09: -4836341464230676515
+      Barao_Espirro_10: 8990317344788398689
+      Barao_Espirro_11: 2737702826660408344
+      Barao_Espirro_12: 8365535867261370174
+      Barao_Espirro_13: -8534264671915600297
+      Barao_Espirro_14: -6638216274666838648
+      Barao_Espirro_15: -1645870495378248217
+      Barao_Espirro_16: -8522949377897908750
+      Barao_Espirro_17: 4237318262889568190
+      Barao_Espirro_18: 4959606898733549231
+      Barao_Espirro_19: -3260481844399248678
+      Barao_Espirro_20: 5981689573682740466
+      Barao_Espirro_21: 3286319881292412478
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

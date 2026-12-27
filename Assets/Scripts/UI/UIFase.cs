@@ -11,6 +11,9 @@ public class UIFase : MonoBehaviour
     [Header("HUD")]
     public Image[] coracoes;
     public Sprite coracaoCheio, coracaoVazio;
+    [Tooltip("Placa atrás dos corações: a largura acompanha a vida máxima.")]
+    public RectTransform placaCoracoes;
+    public float placaMargem = 150f, placaPorCoracao = 72f;
     public Image iconeEstrela;
     public Text textoEstrelas;
     public GameObject grupoLacos;
@@ -115,6 +118,8 @@ public class UIFase : MonoBehaviour
         // corações (o último pulsa)
         if (kat != null)
         {
+            if (placaCoracoes != null)
+                placaCoracoes.sizeDelta = new Vector2(placaMargem + placaPorCoracao * Mathf.Min(kat.VidaMaxima, coracoes.Length), placaCoracoes.sizeDelta.y);
             for (int i = 0; i < coracoes.Length; i++)
             {
                 bool existe = i < kat.VidaMaxima;

@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 8873214092665444881}
   - component: {fileID: 2940971988342273366}
   - component: {fileID: 7434706653923392617}
+  - component: {fileID: 6393305811076744443}
   m_Layer: 0
   m_Name: CaoGravata
   m_TagString: Untagged
@@ -116,3 +117,31 @@ MonoBehaviour:
   desenhoOlhaDireita: 1
   ehNinja: 0
   velocidade: 1.2
+--- !u!114 &6393305811076744443
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5908839400984948299}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 201a6dd1405274f4c82f2c6db283ebed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AnimarSprite
+  conjuntos:
+  - parado: {fileID: 21300000, guid: 8622e2da2b0565347a44ec2b87a9434f, type: 3}
+    quadros:
+    - {fileID: 21300000, guid: a4a77a9c936ff5a429f42761555cbf95, type: 3}
+    - {fileID: 21300000, guid: f9fcaf20cd074ee41b12492551f2de33, type: 3}
+    - {fileID: 21300000, guid: 89e7bfeba6bd61d4295d1ada429c78d0, type: 3}
+    - {fileID: 21300000, guid: 36c26ac1295e2294cb0011d30beba642, type: 3}
+    fps: 8
+    sempre: 0
+  - parado: {fileID: 21300000, guid: 5efdd6d0a94da0840a0fc0f506a7bd50, type: 3}
+    quadros:
+    - {fileID: 21300000, guid: 5d956d3a061be074dab9f080c1bc9ac2, type: 3}
+    - {fileID: 21300000, guid: 080afaa231cc8f74ebc454dff52a3550, type: 3}
+    fps: 5
+    sempre: 1
+  velocidadeMinima: 0.2

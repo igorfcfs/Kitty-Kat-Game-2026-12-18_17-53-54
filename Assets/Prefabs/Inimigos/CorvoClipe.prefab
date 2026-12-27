@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 8937738386546995111}
   - component: {fileID: 2717857011237716670}
   - component: {fileID: 8993792626674645524}
+  - component: {fileID: 1026080941296775213}
   m_Layer: 0
   m_Name: CorvoClipe
   m_TagString: Untagged
@@ -115,3 +116,25 @@ MonoBehaviour:
   direita: 3
   desenhoOlhaDireita: 1
   ehNinja: 0
+--- !u!114 &1026080941296775213
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2385687553215811773}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 201a6dd1405274f4c82f2c6db283ebed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AnimarSprite
+  conjuntos:
+  - parado: {fileID: 21300000, guid: 2b800503125576c4b900474a1af2a6c7, type: 3}
+    quadros:
+    - {fileID: 21300000, guid: 6f2fc6d8300e64b4eb531565db30a143, type: 3}
+    - {fileID: 21300000, guid: 8d403cb8e80f0034cacda587f78ce69e, type: 3}
+    - {fileID: 21300000, guid: 2771d48b3d728534f8de6921b477896f, type: 3}
+    - {fileID: 21300000, guid: 8d403cb8e80f0034cacda587f78ce69e, type: 3}
+    fps: 12
+    sempre: 0
+  velocidadeMinima: 0.2

@@ -1,0 +1,444 @@
+fileFormatVersion: 2
+guid: 3c1e5a4b71cc0fea2a349b2344d4d617
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8066366830264341041
+    second: Barao_GravataPresa_00
+  - first:
+      213: 8272210800677962639
+    second: Barao_GravataPresa_01
+  - first:
+      213: -973948678163377704
+    second: Barao_GravataPresa_02
+  - first:
+      213: -8580197788401254456
+    second: Barao_GravataPresa_03
+  - first:
+      213: -4824819361349421263
+    second: Barao_GravataPresa_04
+  - first:
+      213: 3298827391483033471
+    second: Barao_GravataPresa_05
+  - first:
+      213: 5115719683849023367
+    second: Barao_GravataPresa_06
+  - first:
+      213: -7343437372867853867
+    second: Barao_GravataPresa_07
+  - first:
+      213: -7045962883753290399
+    second: Barao_GravataPresa_08
+  - first:
+      213: 4080061073903630065
+    second: Barao_GravataPresa_09
+  - first:
+      213: -1202264947353373975
+    second: Barao_GravataPresa_10
+  - first:
+      213: -6905739088107707607
+    second: Barao_GravataPresa_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 62.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Barao_GravataPresa_00
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1217
+        width: 499
+        height: 391
+      alignment: 9
+      pivot: {x: 0.61723, y: 0.02526}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3300083acb2c9b5ff1b97e19712f8d10
+      internalID: -8066366830264341041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_GravataPresa_01
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 1212
+        width: 506
+        height: 396
+      alignment: 9
+      pivot: {x: 0.60870, y: 0.02999}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b30cb5eb315e271afe8306d73d63f9
+      internalID: 8272210800677962639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_GravataPresa_02
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 1205
+        width: 515
+        height: 403
+      alignment: 9
+      pivot: {x: 0.59806, y: 0.04187}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1d82889987643ef55f1388aaf34d7b2
+      internalID: -973948678163377704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_GravataPresa_03
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 797
+        width: 518
+        height: 404
+      alignment: 9
+      pivot: {x: 0.59459, y: 0.04177}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28fa5e6161d4d542bc23806ad66c0929
+      internalID: -8580197788401254456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_GravataPresa_04
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 802
+        width: 517
+        height: 399
+      alignment: 9
+      pivot: {x: 0.59574, y: 0.03227}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f385e806eb6141810471a987e2f1f63
+      internalID: -4824819361349421263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_GravataPresa_05
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 807
+        width: 511
+        height: 394
+      alignment: 9
+      pivot: {x: 0.60274, y: 0.02506}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71047ed3aec34282ecf6cb2913d17e0a
+      internalID: 3298827391483033471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_GravataPresa_06
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 401
+        width: 501
+        height: 392
+      alignment: 9
+      pivot: {x: 0.61477, y: 0.02519}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21f4d09934ef1c83dcd616e99d429f9
+      internalID: 5115719683849023367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_GravataPresa_07
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 403
+        width: 504
+        height: 390
+      alignment: 9
+      pivot: {x: 0.61111, y: 0.03045}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7c6b18b48a6d1e6cfa0dd18a069554
+      internalID: -7343437372867853867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_GravataPresa_08
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 400
+        width: 505
+        height: 393
+      alignment: 9
+      pivot: {x: 0.60990, y: 0.04294}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d526235a9dfc53db5d9418ad48f759a
+      internalID: -7045962883753290399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_GravataPresa_09
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 5
+        width: 499
+        height: 391
+      alignment: 9
+      pivot: {x: 0.61723, y: 0.04316}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f9f0b455cf215cbac02cc209161df1
+      internalID: 4080061073903630065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_GravataPresa_10
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 8
+        width: 490
+        height: 388
+      alignment: 9
+      pivot: {x: 0.62857, y: 0.03318}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d860ab769413c32cb768526f97a7984
+      internalID: -1202264947353373975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_GravataPresa_11
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 8
+        width: 490
+        height: 388
+      alignment: 9
+      pivot: {x: 0.62857, y: 0.02545}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d58f752f75b5c706d9a210af235d27a0
+      internalID: -6905739088107707607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Barao_GravataPresa_00: -8066366830264341041
+      Barao_GravataPresa_01: 8272210800677962639
+      Barao_GravataPresa_02: -973948678163377704
+      Barao_GravataPresa_03: -8580197788401254456
+      Barao_GravataPresa_04: -4824819361349421263
+      Barao_GravataPresa_05: 3298827391483033471
+      Barao_GravataPresa_06: 5115719683849023367
+      Barao_GravataPresa_07: -7343437372867853867
+      Barao_GravataPresa_08: -7045962883753290399
+      Barao_GravataPresa_09: 4080061073903630065
+      Barao_GravataPresa_10: -1202264947353373975
+      Barao_GravataPresa_11: -6905739088107707607
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

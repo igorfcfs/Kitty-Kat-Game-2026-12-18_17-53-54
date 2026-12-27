@@ -1,0 +1,652 @@
+fileFormatVersion: 2
+guid: feddf990fd4c09612c444204e6653d7b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7517466331919247736
+    second: Barao_Parado_00
+  - first:
+      213: -6246429952394041154
+    second: Barao_Parado_01
+  - first:
+      213: -5943641851381846677
+    second: Barao_Parado_02
+  - first:
+      213: 6424590293995299795
+    second: Barao_Parado_03
+  - first:
+      213: 2690600155268623383
+    second: Barao_Parado_04
+  - first:
+      213: 5839909779838386111
+    second: Barao_Parado_05
+  - first:
+      213: -732986232676468190
+    second: Barao_Parado_06
+  - first:
+      213: -1061869972382860990
+    second: Barao_Parado_07
+  - first:
+      213: -5321103253334274789
+    second: Barao_Parado_08
+  - first:
+      213: -1799332999139581672
+    second: Barao_Parado_09
+  - first:
+      213: 3835062803616473459
+    second: Barao_Parado_10
+  - first:
+      213: 7569581498870365337
+    second: Barao_Parado_11
+  - first:
+      213: -469415601620820693
+    second: Barao_Parado_12
+  - first:
+      213: -5706411103549236404
+    second: Barao_Parado_13
+  - first:
+      213: 1137814352378923047
+    second: Barao_Parado_14
+  - first:
+      213: -8365699171272760900
+    second: Barao_Parado_15
+  - first:
+      213: -18703213881974101
+    second: Barao_Parado_16
+  - first:
+      213: 1538310716555246653
+    second: Barao_Parado_17
+  - first:
+      213: 8852023171463256460
+    second: Barao_Parado_18
+  - first:
+      213: -7544933998641412662
+    second: Barao_Parado_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 62.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Barao_Parado_00
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1640
+        width: 337
+        height: 400
+      alignment: 9
+      pivot: {x: 0.44807, y: 0.02469}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 529ab0802ed1c3d422ec687a6945372c
+      internalID: -7517466331919247736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Parado_01
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 1638
+        width: 337
+        height: 402
+      alignment: 9
+      pivot: {x: 0.44510, y: 0.02456}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d48cc6cfdbd075f160ba52630f03fb9a
+      internalID: -6246429952394041154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Parado_02
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 1636
+        width: 339
+        height: 404
+      alignment: 9
+      pivot: {x: 0.44248, y: 0.02444}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f910bdfbda3874da2164e9322c66dd1
+      internalID: -5943641851381846677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Parado_03
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1634
+        width: 340
+        height: 406
+      alignment: 9
+      pivot: {x: 0.43824, y: 0.02432}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d40d0f374886d0e8c7ef0f558a6f35b0
+      internalID: 6424590293995299795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Parado_04
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1223
+        width: 341
+        height: 407
+      alignment: 9
+      pivot: {x: 0.43695, y: 0.02426}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5126b0186ade39799a9ffa8287663a9
+      internalID: 2690600155268623383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Parado_05
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 1222
+        width: 342
+        height: 408
+      alignment: 9
+      pivot: {x: 0.43567, y: 0.02420}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 588b6463124f026f460de7bd0ce214f0
+      internalID: 5839909779838386111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Parado_06
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 1222
+        width: 342
+        height: 408
+      alignment: 9
+      pivot: {x: 0.43567, y: 0.02420}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf00e5d0bed17ce5678d3b899737064
+      internalID: -732986232676468190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Parado_07
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 1222
+        width: 342
+        height: 408
+      alignment: 9
+      pivot: {x: 0.43567, y: 0.02420}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eff98657ae39f444ffc04a6c8c023f2e
+      internalID: -1061869972382860990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Parado_08
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 811
+        width: 342
+        height: 407
+      alignment: 9
+      pivot: {x: 0.43567, y: 0.02426}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d4fe87d6d6681bf889f2578799eb913
+      internalID: -5321103253334274789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Parado_09
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 813
+        width: 342
+        height: 405
+      alignment: 9
+      pivot: {x: 0.43860, y: 0.02438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b5e89113648009ff0e36d47262d29c
+      internalID: -1799332999139581672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Parado_10
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 815
+        width: 341
+        height: 403
+      alignment: 9
+      pivot: {x: 0.43988, y: 0.02450}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1943bc89c63bc04f5d02f2531eb24d1a
+      internalID: 3835062803616473459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Parado_11
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 817
+        width: 340
+        height: 401
+      alignment: 9
+      pivot: {x: 0.44412, y: 0.02463}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d032735feb41d3201a534a98366f27
+      internalID: 7569581498870365337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Parado_12
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 408
+        width: 339
+        height: 399
+      alignment: 9
+      pivot: {x: 0.44543, y: 0.02475}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2c01a941cb5810908e8dcb95753c20
+      internalID: -469415601620820693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Parado_13
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 410
+        width: 338
+        height: 397
+      alignment: 9
+      pivot: {x: 0.44970, y: 0.02487}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55867f22f56385fd776eb4b61b109522
+      internalID: -5706411103549236404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Parado_14
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 411
+        width: 337
+        height: 396
+      alignment: 9
+      pivot: {x: 0.45104, y: 0.02494}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc58225992795bf334254db3ae972197
+      internalID: 1137814352378923047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Parado_15
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 412
+        width: 336
+        height: 395
+      alignment: 9
+      pivot: {x: 0.45238, y: 0.02500}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc34313f55161814fcd76ad0535245b8
+      internalID: -8365699171272760900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Parado_16
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 9
+        width: 336
+        height: 395
+      alignment: 9
+      pivot: {x: 0.45238, y: 0.02500}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb9aae0e816e8231c2ce7ca950a99ef6
+      internalID: -18703213881974101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Parado_17
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 9
+        width: 336
+        height: 395
+      alignment: 9
+      pivot: {x: 0.45238, y: 0.02500}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd36ded92ced80409708499236b142b
+      internalID: 1538310716555246653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Parado_18
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 8
+        width: 336
+        height: 396
+      alignment: 9
+      pivot: {x: 0.45238, y: 0.02494}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 839c87007d038c454926b6faa35cb4e4
+      internalID: 8852023171463256460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Parado_19
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 6
+        width: 336
+        height: 398
+      alignment: 9
+      pivot: {x: 0.44940, y: 0.02481}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a3cf162032178b5d1af3c7b0b0b230
+      internalID: -7544933998641412662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Barao_Parado_00: -7517466331919247736
+      Barao_Parado_01: -6246429952394041154
+      Barao_Parado_02: -5943641851381846677
+      Barao_Parado_03: 6424590293995299795
+      Barao_Parado_04: 2690600155268623383
+      Barao_Parado_05: 5839909779838386111
+      Barao_Parado_06: -732986232676468190
+      Barao_Parado_07: -1061869972382860990
+      Barao_Parado_08: -5321103253334274789
+      Barao_Parado_09: -1799332999139581672
+      Barao_Parado_10: 3835062803616473459
+      Barao_Parado_11: 7569581498870365337
+      Barao_Parado_12: -469415601620820693
+      Barao_Parado_13: -5706411103549236404
+      Barao_Parado_14: 1137814352378923047
+      Barao_Parado_15: -8365699171272760900
+      Barao_Parado_16: -18703213881974101
+      Barao_Parado_17: 1538310716555246653
+      Barao_Parado_18: 8852023171463256460
+      Barao_Parado_19: -7544933998641412662
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

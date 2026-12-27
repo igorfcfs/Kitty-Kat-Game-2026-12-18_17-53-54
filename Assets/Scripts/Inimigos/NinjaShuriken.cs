@@ -14,7 +14,7 @@ public class NinjaShuriken : Inimigo
     {
         base.Awake();
         ehNinja = true;
-        desenhoOlhaDireita = false;
+        desenhoOlhaDireita = true;
     }
 
     protected override void Comportamento()

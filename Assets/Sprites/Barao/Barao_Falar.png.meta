@@ -1,0 +1,444 @@
+fileFormatVersion: 2
+guid: bc44ac5d2120647897cf174d6c89ca70
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 451145513513035384
+    second: Barao_Falar_00
+  - first:
+      213: -381412337449742389
+    second: Barao_Falar_01
+  - first:
+      213: -7701515542920032515
+    second: Barao_Falar_02
+  - first:
+      213: 4346743089710495757
+    second: Barao_Falar_03
+  - first:
+      213: -6684585554651745606
+    second: Barao_Falar_04
+  - first:
+      213: 9167327870587434382
+    second: Barao_Falar_05
+  - first:
+      213: -771217509671940523
+    second: Barao_Falar_06
+  - first:
+      213: -1088885607410774679
+    second: Barao_Falar_07
+  - first:
+      213: 7311154721345339482
+    second: Barao_Falar_08
+  - first:
+      213: -5376354182141950068
+    second: Barao_Falar_09
+  - first:
+      213: -8898540272497861651
+    second: Barao_Falar_10
+  - first:
+      213: -7987482336713268091
+    second: Barao_Falar_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 62.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Barao_Falar_00
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1228
+        width: 394
+        height: 400
+      alignment: 9
+      pivot: {x: 0.52284, y: 0.02469}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e7e073f63d39b212da405a9c34cb59e
+      internalID: 451145513513035384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Falar_01
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 1225
+        width: 390
+        height: 403
+      alignment: 9
+      pivot: {x: 0.51026, y: 0.02450}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 237b1b21d81d08d25d3c356376e94ae4
+      internalID: -381412337449742389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Falar_02
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 1224
+        width: 392
+        height: 404
+      alignment: 9
+      pivot: {x: 0.50765, y: 0.02444}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a211880e628996eaaf1ed4004abef0b8
+      internalID: -7701515542920032515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Falar_03
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 817
+        width: 397
+        height: 403
+      alignment: 9
+      pivot: {x: 0.51134, y: 0.02450}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004a5de9bcf5abfcf582572ccab1289e
+      internalID: 4346743089710495757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Falar_04
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 818
+        width: 398
+        height: 402
+      alignment: 9
+      pivot: {x: 0.51508, y: 0.02456}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cae6caea89a09604f505677c052a9b8f
+      internalID: -6684585554651745606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Falar_05
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 818
+        width: 396
+        height: 402
+      alignment: 9
+      pivot: {x: 0.51768, y: 0.02456}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae24f7d280a4271aea56e92e562f14e
+      internalID: 9167327870587434382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Falar_06
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 411
+        width: 394
+        height: 402
+      alignment: 9
+      pivot: {x: 0.52284, y: 0.02456}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e36581454eef67d67a1b94c70776acac
+      internalID: -771217509671940523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Falar_07
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 410
+        width: 397
+        height: 403
+      alignment: 9
+      pivot: {x: 0.53149, y: 0.02450}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b271dbc40ccc796d6568dcbe096630e6
+      internalID: -1088885607410774679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Falar_08
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 411
+        width: 402
+        height: 402
+      alignment: 9
+      pivot: {x: 0.54229, y: 0.02456}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8f795881c1de4e2ff5246ed65deebd2
+      internalID: 7311154721345339482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Falar_09
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 6
+        width: 405
+        height: 400
+      alignment: 9
+      pivot: {x: 0.54815, y: 0.02469}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b772dd363b29717b0facfb9e3c0a654
+      internalID: -5376354182141950068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Falar_10
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 8
+        width: 405
+        height: 398
+      alignment: 9
+      pivot: {x: 0.54568, y: 0.02481}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea553ac304360a0f3c9feca76d41138
+      internalID: -8898540272497861651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Falar_11
+      rect:
+        serializedVersion: 2
+        x: 822
+        y: 8
+        width: 402
+        height: 398
+      alignment: 9
+      pivot: {x: 0.53731, y: 0.02481}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f891b3192c48d80e2d8cc5c40445cba6
+      internalID: -7987482336713268091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Barao_Falar_00: 451145513513035384
+      Barao_Falar_01: -381412337449742389
+      Barao_Falar_02: -7701515542920032515
+      Barao_Falar_03: 4346743089710495757
+      Barao_Falar_04: -6684585554651745606
+      Barao_Falar_05: 9167327870587434382
+      Barao_Falar_06: -771217509671940523
+      Barao_Falar_07: -1088885607410774679
+      Barao_Falar_08: 7311154721345339482
+      Barao_Falar_09: -5376354182141950068
+      Barao_Falar_10: -8898540272497861651
+      Barao_Falar_11: -7987482336713268091
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

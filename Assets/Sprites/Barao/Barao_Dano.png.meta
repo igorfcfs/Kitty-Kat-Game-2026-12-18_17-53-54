@@ -1,0 +1,392 @@
+fileFormatVersion: 2
+guid: 5a5ff5e841f5fca12d770fd460668ddb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1473197211935625574
+    second: Barao_Dano_00
+  - first:
+      213: -2834463114382785834
+    second: Barao_Dano_01
+  - first:
+      213: -9185270883278984190
+    second: Barao_Dano_02
+  - first:
+      213: -1248643242222347498
+    second: Barao_Dano_03
+  - first:
+      213: 4923889793790954073
+    second: Barao_Dano_04
+  - first:
+      213: 2335391868154785288
+    second: Barao_Dano_05
+  - first:
+      213: -6098722144809741836
+    second: Barao_Dano_06
+  - first:
+      213: -5533057158652374012
+    second: Barao_Dano_07
+  - first:
+      213: -583448244221185627
+    second: Barao_Dano_08
+  - first:
+      213: -3163702301688980798
+    second: Barao_Dano_09
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 62.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Barao_Dano_00
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 439
+        width: 339
+        height: 401
+      alignment: 9
+      pivot: {x: 0.44543, y: 0.02463}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e11fabf5933154bae6371ff685e7fc
+      internalID: 1473197211935625574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Dano_01
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 514
+        width: 395
+        height: 326
+      alignment: 9
+      pivot: {x: 0.44557, y: 0.02416}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cfa3178af7409444d25b39a1b202e85
+      internalID: -2834463114382785834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Dano_02
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 471
+        width: 387
+        height: 369
+      alignment: 9
+      pivot: {x: 0.48579, y: 0.02405}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 447aba1880b6c35792560323419384f8
+      internalID: -9185270883278984190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Dano_03
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 411
+        width: 382
+        height: 429
+      alignment: 9
+      pivot: {x: 0.50524, y: 0.02302}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e332968c7e2bc6e094c1fd969dccf006
+      internalID: -1248643242222347498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Dano_04
+      rect:
+        serializedVersion: 2
+        x: 1523
+        y: 423
+        width: 385
+        height: 417
+      alignment: 9
+      pivot: {x: 0.50390, y: 0.02368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb916de1e2cd132df9b90921c80a6627
+      internalID: 4923889793790954073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Dano_05
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 18
+        width: 376
+        height: 389
+      alignment: 9
+      pivot: {x: 0.49734, y: 0.02539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 131ca24fadab19a7b1e71cb84af02da8
+      internalID: 2335391868154785288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Dano_06
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 21
+        width: 372
+        height: 386
+      alignment: 9
+      pivot: {x: 0.49462, y: 0.02558}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1efd635278483b6f1eb3eabfd704beca
+      internalID: -6098722144809741836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Dano_07
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 15
+        width: 357
+        height: 392
+      alignment: 9
+      pivot: {x: 0.47339, y: 0.02519}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b9acca8bd9f9902c2288e3b1d0ab2dc
+      internalID: -5533057158652374012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Dano_08
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 9
+        width: 344
+        height: 398
+      alignment: 9
+      pivot: {x: 0.45349, y: 0.02481}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e7954e36ba8cc48c7dc6f73e06bfb69
+      internalID: -583448244221185627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Dano_09
+      rect:
+        serializedVersion: 2
+        x: 1469
+        y: 6
+        width: 339
+        height: 401
+      alignment: 9
+      pivot: {x: 0.44543, y: 0.02463}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7d32de05cecaeb3516bf61a0c160e3
+      internalID: -3163702301688980798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Barao_Dano_00: 1473197211935625574
+      Barao_Dano_01: -2834463114382785834
+      Barao_Dano_02: -9185270883278984190
+      Barao_Dano_03: -1248643242222347498
+      Barao_Dano_04: 4923889793790954073
+      Barao_Dano_05: 2335391868154785288
+      Barao_Dano_06: -6098722144809741836
+      Barao_Dano_07: -5533057158652374012
+      Barao_Dano_08: -583448244221185627
+      Barao_Dano_09: -3163702301688980798
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

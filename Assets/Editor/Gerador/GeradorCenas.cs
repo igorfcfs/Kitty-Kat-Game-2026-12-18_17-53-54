@@ -56,6 +56,7 @@ public static class GeradorCenas
             Creditos();
             ListaDoBuild();
             AssetDatabase.SaveAssets();
+            ArtePintada.AplicarEmTudo();
         }
         finally
         {

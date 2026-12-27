@@ -1,0 +1,600 @@
+fileFormatVersion: 2
+guid: cb465b4580e08d25445029843de5e912
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4730782617228790780
+    second: Barao_Chicote_00
+  - first:
+      213: -3789661927198612062
+    second: Barao_Chicote_01
+  - first:
+      213: 8553592413303973847
+    second: Barao_Chicote_02
+  - first:
+      213: -2539203171949130757
+    second: Barao_Chicote_03
+  - first:
+      213: -4717815644072085515
+    second: Barao_Chicote_04
+  - first:
+      213: 6967390004764807315
+    second: Barao_Chicote_05
+  - first:
+      213: 6880031738921628582
+    second: Barao_Chicote_06
+  - first:
+      213: 3721171250356980477
+    second: Barao_Chicote_07
+  - first:
+      213: 4247593110318410642
+    second: Barao_Chicote_08
+  - first:
+      213: 4268527600674939843
+    second: Barao_Chicote_09
+  - first:
+      213: 3116302444290845059
+    second: Barao_Chicote_10
+  - first:
+      213: 8356338107415967386
+    second: Barao_Chicote_11
+  - first:
+      213: 6701938639958947523
+    second: Barao_Chicote_12
+  - first:
+      213: 8295333672914625141
+    second: Barao_Chicote_13
+  - first:
+      213: -136341251928764800
+    second: Barao_Chicote_14
+  - first:
+      213: -6110999315771606182
+    second: Barao_Chicote_15
+  - first:
+      213: -5134056242375681152
+    second: Barao_Chicote_16
+  - first:
+      213: 467792009494527484
+    second: Barao_Chicote_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 62.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Barao_Chicote_00
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1619
+        width: 339
+        height: 401
+      alignment: 9
+      pivot: {x: 0.44543, y: 0.02463}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 160e28372af3b8058c68fb2f549539e1
+      internalID: -4730782617228790780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Chicote_01
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 1620
+        width: 338
+        height: 400
+      alignment: 9
+      pivot: {x: 0.44379, y: 0.02469}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370ec59fcd88aa524e0b1fdd60e71af9
+      internalID: -3789661927198612062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Chicote_02
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 1624
+        width: 336
+        height: 396
+      alignment: 9
+      pivot: {x: 0.44048, y: 0.02494}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c512cd645321c9aa7df25ffd895f2b4
+      internalID: 8553592413303973847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Chicote_03
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1627
+        width: 333
+        height: 393
+      alignment: 9
+      pivot: {x: 0.43844, y: 0.02513}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ecd0de8223c3c0c0156764a6b2b64a5
+      internalID: -2539203171949130757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Chicote_04
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1223
+        width: 333
+        height: 392
+      alignment: 9
+      pivot: {x: 0.43844, y: 0.02519}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b75df57e0d01da03ed26452593eddfa7
+      internalID: -4717815644072085515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Chicote_05
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 1227
+        width: 329
+        height: 388
+      alignment: 9
+      pivot: {x: 0.43465, y: 0.02545}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ea04ce8c18745e8b901e467ee75b1d0
+      internalID: 6967390004764807315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Chicote_06
+      rect:
+        serializedVersion: 2
+        x: 674
+        y: 1231
+        width: 326
+        height: 384
+      alignment: 9
+      pivot: {x: 0.42945, y: 0.02311}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 426a61f0f499a5647cd19066c5d7ee04
+      internalID: 6880031738921628582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Chicote_07
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 1221
+        width: 380
+        height: 394
+      alignment: 9
+      pivot: {x: 0.50526, y: 0.02506}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dad7b2d9878b83e8cac5f870a6658c4
+      internalID: 3721171250356980477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Chicote_08
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 812
+        width: 507
+        height: 405
+      alignment: 9
+      pivot: {x: 0.62327, y: 0.02438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eccadce558f358549ec3dc528f82098d
+      internalID: 4247593110318410642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Chicote_09
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 817
+        width: 555
+        height: 400
+      alignment: 9
+      pivot: {x: 0.65946, y: 0.02469}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 983b23edee55b6171a4aae7eecd9ba74
+      internalID: 4268527600674939843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Chicote_10
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 821
+        width: 548
+        height: 396
+      alignment: 9
+      pivot: {x: 0.65511, y: 0.02494}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e98084f39b7fceb9c703976b4b9a807
+      internalID: 3116302444290845059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Chicote_11
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 413
+        width: 525
+        height: 395
+      alignment: 9
+      pivot: {x: 0.64190, y: 0.02500}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e75740a7ef4223d31fe78f43be961d2b
+      internalID: 8356338107415967386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Chicote_12
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 413
+        width: 507
+        height: 395
+      alignment: 9
+      pivot: {x: 0.62919, y: 0.02500}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 704bf1bd8e5649f6bbe4fb98955621c6
+      internalID: 6701938639958947523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Chicote_13
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 412
+        width: 419
+        height: 396
+      alignment: 9
+      pivot: {x: 0.55370, y: 0.02494}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99b74942e4c8382a0dbc88c6559c1ec7
+      internalID: 8295333672914625141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Chicote_14
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 11
+        width: 376
+        height: 397
+      alignment: 9
+      pivot: {x: 0.50798, y: 0.02487}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca639ce236b264d3c53b925a7ac35e69
+      internalID: -136341251928764800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Chicote_15
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 11
+        width: 365
+        height: 397
+      alignment: 9
+      pivot: {x: 0.49315, y: 0.02487}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7765ae1c5e549c0274b778359214ee59
+      internalID: -6110999315771606182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Chicote_16
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 8
+        width: 348
+        height: 400
+      alignment: 9
+      pivot: {x: 0.46264, y: 0.02469}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a2171519d1f07464019bc5d58a261e
+      internalID: -5134056242375681152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Chicote_17
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 7
+        width: 339
+        height: 401
+      alignment: 9
+      pivot: {x: 0.44543, y: 0.02463}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf4ac337c22178e35c11f9cb1032c7dd
+      internalID: 467792009494527484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Barao_Chicote_00: -4730782617228790780
+      Barao_Chicote_01: -3789661927198612062
+      Barao_Chicote_02: 8553592413303973847
+      Barao_Chicote_03: -2539203171949130757
+      Barao_Chicote_04: -4717815644072085515
+      Barao_Chicote_05: 6967390004764807315
+      Barao_Chicote_06: 6880031738921628582
+      Barao_Chicote_07: 3721171250356980477
+      Barao_Chicote_08: 4247593110318410642
+      Barao_Chicote_09: 4268527600674939843
+      Barao_Chicote_10: 3116302444290845059
+      Barao_Chicote_11: 8356338107415967386
+      Barao_Chicote_12: 6701938639958947523
+      Barao_Chicote_13: 8295333672914625141
+      Barao_Chicote_14: -136341251928764800
+      Barao_Chicote_15: -6110999315771606182
+      Barao_Chicote_16: -5134056242375681152
+      Barao_Chicote_17: 467792009494527484
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

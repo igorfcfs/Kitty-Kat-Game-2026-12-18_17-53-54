@@ -145,7 +145,7 @@ public class ChefeMestraNanquim : Chefe
         // corre até o meio do telhado e para ali (sempre num lugar que a Kat alcança)
         float destino = Meio;
         float dir = Mathf.Abs(destino - transform.position.x) > 0.1f ? Mathf.Sign(destino - transform.position.x) : 1f;
-        Virar(dir, false);
+        Virar(dir, true);
         // aviso 0,6 s: agacha e pisca
         Som.Tocar("tsc");
         float t = 0f;
@@ -234,7 +234,7 @@ public class ChefeMestraNanquim : Chefe
                         float cx = iniC[i].x;
                         clones[i].position = new Vector3(Mathf.Clamp(Mathf.Lerp(cx, cx + Mathf.Sign(alvo - cx) * 2f, k), Esq - 1f, Dir + 1f), chaoY, 0f);
                     }
-                    Virar(Mathf.Sign(alvo - transform.position.x), false);
+                    Virar(Mathf.Sign(alvo - transform.position.x), true);
                     yield return null;
                 }
                 perigosa = false;

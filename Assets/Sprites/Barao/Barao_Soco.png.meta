@@ -1,0 +1,496 @@
+fileFormatVersion: 2
+guid: 23bd6aa90b1835a63957462b2efc0009
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3909803544337958464
+    second: Barao_Soco_00
+  - first:
+      213: 6656398970979649092
+    second: Barao_Soco_01
+  - first:
+      213: -8652585873431253679
+    second: Barao_Soco_02
+  - first:
+      213: 5592520559217002484
+    second: Barao_Soco_03
+  - first:
+      213: 5604301702841399806
+    second: Barao_Soco_04
+  - first:
+      213: 4049585604377944878
+    second: Barao_Soco_05
+  - first:
+      213: 3347277083109927276
+    second: Barao_Soco_06
+  - first:
+      213: 9015117291591652463
+    second: Barao_Soco_07
+  - first:
+      213: -3313788904522618844
+    second: Barao_Soco_08
+  - first:
+      213: -334245091393759796
+    second: Barao_Soco_09
+  - first:
+      213: 2241813682381101508
+    second: Barao_Soco_10
+  - first:
+      213: -2124554308298449832
+    second: Barao_Soco_11
+  - first:
+      213: -4174307793586483975
+    second: Barao_Soco_12
+  - first:
+      213: 7093316495597408902
+    second: Barao_Soco_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 62.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Barao_Soco_00
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 815
+        width: 349
+        height: 401
+      alignment: 9
+      pivot: {x: 0.46132, y: 0.02463}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91320caf8b8bc0119b68d0ca502cc991
+      internalID: -3909803544337958464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Soco_01
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 815
+        width: 335
+        height: 401
+      alignment: 9
+      pivot: {x: 0.44179, y: 0.02463}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0236ececa266da3c4f11ed6173941e0c
+      internalID: 6656398970979649092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Soco_02
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 818
+        width: 318
+        height: 398
+      alignment: 9
+      pivot: {x: 0.41824, y: 0.02481}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea042f760f3fee498b905796048fefb2
+      internalID: -8652585873431253679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Soco_03
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 822
+        width: 313
+        height: 394
+      alignment: 9
+      pivot: {x: 0.41534, y: 0.02506}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f986a694f54e725dd1f424c9b817a6c
+      internalID: 5592520559217002484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Soco_04
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 823
+        width: 311
+        height: 393
+      alignment: 9
+      pivot: {x: 0.41479, y: 0.02513}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24d5361360ee5826be0722d7d17c012
+      internalID: 5604301702841399806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Soco_05
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 827
+        width: 308
+        height: 389
+      alignment: 9
+      pivot: {x: 0.41558, y: 0.02539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6cce3e3c47ec51d59d54d69ae9799a4
+      internalID: 4049585604377944878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Soco_06
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 413
+        width: 418
+        height: 398
+      alignment: 9
+      pivot: {x: 0.55024, y: 0.02481}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e258505616f7f8411b4162de7c860298
+      internalID: 3347277083109927276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Soco_07
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 409
+        width: 459
+        height: 402
+      alignment: 9
+      pivot: {x: 0.57952, y: 0.02456}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf6021ccb71377bb317420c96463cc5
+      internalID: 9015117291591652463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Soco_08
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 416
+        width: 452
+        height: 395
+      alignment: 9
+      pivot: {x: 0.57743, y: 0.02500}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f35eb6103cf3b0f31bf15ddaaed33688
+      internalID: -3313788904522618844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Soco_09
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 418
+        width: 448
+        height: 393
+      alignment: 9
+      pivot: {x: 0.57589, y: 0.02513}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd2167429be6ae0f59c9936b81ddbaa
+      internalID: -334245091393759796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Soco_10
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 14
+        width: 434
+        height: 391
+      alignment: 9
+      pivot: {x: 0.56221, y: 0.02526}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 872e0e5bfa34127775074f1e5a160e0c
+      internalID: 2241813682381101508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Soco_11
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 9
+        width: 396
+        height: 396
+      alignment: 9
+      pivot: {x: 0.52020, y: 0.02494}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 695cab275e865aea9ff2d9ce306082d8
+      internalID: -2124554308298449832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Soco_12
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 5
+        width: 362
+        height: 400
+      alignment: 9
+      pivot: {x: 0.47790, y: 0.02469}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8194b2a431d6eab65350be9a45d7efdf
+      internalID: -4174307793586483975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Soco_13
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 4
+        width: 349
+        height: 401
+      alignment: 9
+      pivot: {x: 0.46132, y: 0.02463}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33cac3882a96605dac62559caf7bc833
+      internalID: 7093316495597408902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Barao_Soco_00: -3909803544337958464
+      Barao_Soco_01: 6656398970979649092
+      Barao_Soco_02: -8652585873431253679
+      Barao_Soco_03: 5592520559217002484
+      Barao_Soco_04: 5604301702841399806
+      Barao_Soco_05: 4049585604377944878
+      Barao_Soco_06: 3347277083109927276
+      Barao_Soco_07: 9015117291591652463
+      Barao_Soco_08: -3313788904522618844
+      Barao_Soco_09: -334245091393759796
+      Barao_Soco_10: 2241813682381101508
+      Barao_Soco_11: -2124554308298449832
+      Barao_Soco_12: -4174307793586483975
+      Barao_Soco_13: 7093316495597408902
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

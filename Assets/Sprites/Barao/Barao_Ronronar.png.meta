@@ -1,0 +1,548 @@
+fileFormatVersion: 2
+guid: e4950549c5626de83ad175dbcdc6dd22
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3253285175984356247
+    second: Barao_Ronronar_00
+  - first:
+      213: -8061288499616252555
+    second: Barao_Ronronar_01
+  - first:
+      213: 316662761258255308
+    second: Barao_Ronronar_02
+  - first:
+      213: 8591370893604473886
+    second: Barao_Ronronar_03
+  - first:
+      213: 2433301581707016628
+    second: Barao_Ronronar_04
+  - first:
+      213: 5899388767965153852
+    second: Barao_Ronronar_05
+  - first:
+      213: 7900496623000898930
+    second: Barao_Ronronar_06
+  - first:
+      213: 8896348917073873341
+    second: Barao_Ronronar_07
+  - first:
+      213: 8508251865027353862
+    second: Barao_Ronronar_08
+  - first:
+      213: 84873412500847270
+    second: Barao_Ronronar_09
+  - first:
+      213: -5154102336995470442
+    second: Barao_Ronronar_10
+  - first:
+      213: -4088043096543440979
+    second: Barao_Ronronar_11
+  - first:
+      213: -9063529319758555215
+    second: Barao_Ronronar_12
+  - first:
+      213: -3101197282017404651
+    second: Barao_Ronronar_13
+  - first:
+      213: -4578713814720318998
+    second: Barao_Ronronar_14
+  - first:
+      213: 309893030009384851
+    second: Barao_Ronronar_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 62.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Barao_Ronronar_00
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1442
+        width: 389
+        height: 446
+      alignment: 9
+      pivot: {x: 0.52699, y: 0.02214}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f60937318cc80ef4ec1647eef07cc7fa
+      internalID: -3253285175984356247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Ronronar_01
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 1438
+        width: 390
+        height: 450
+      alignment: 9
+      pivot: {x: 0.52308, y: 0.02194}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02cfb1ce2796e60b303167ed94618bfc
+      internalID: -8061288499616252555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Ronronar_02
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 1432
+        width: 394
+        height: 456
+      alignment: 9
+      pivot: {x: 0.51777, y: 0.02166}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc5ff34607fa1d2247612a67967e795
+      internalID: 316662761258255308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Ronronar_03
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 1427
+        width: 397
+        height: 461
+      alignment: 9
+      pivot: {x: 0.51385, y: 0.02142}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51bd9b6bc124e9306a1d3bab6a698e65
+      internalID: 8591370893604473886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Ronronar_04
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 957
+        width: 401
+        height: 466
+      alignment: 9
+      pivot: {x: 0.51122, y: 0.02119}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7dfd1fa4c967af85641bac3c7b80035
+      internalID: 2433301581707016628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Ronronar_05
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 953
+        width: 404
+        height: 470
+      alignment: 9
+      pivot: {x: 0.51238, y: 0.02101}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76990f5b4cebb1c4900b4164632111c8
+      internalID: 5899388767965153852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Ronronar_06
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 971
+        width: 405
+        height: 452
+      alignment: 9
+      pivot: {x: 0.51111, y: 0.02185}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 377f5dfd8d26e248050f02d561df80e6
+      internalID: 7900496623000898930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Ronronar_07
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 966
+        width: 403
+        height: 457
+      alignment: 9
+      pivot: {x: 0.51365, y: 0.02161}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c3cb1465eda5c541089fe22b24d3b67
+      internalID: 8896348917073873341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Ronronar_08
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 487
+        width: 398
+        height: 462
+      alignment: 9
+      pivot: {x: 0.51508, y: 0.02137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad03fcf610bdc0a3e15044d4a440906e
+      internalID: 8508251865027353862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Ronronar_09
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 482
+        width: 392
+        height: 467
+      alignment: 9
+      pivot: {x: 0.52041, y: 0.02115}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64256741bdd9dee97d9d1b54427397ab
+      internalID: 84873412500847270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Ronronar_10
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 477
+        width: 387
+        height: 472
+      alignment: 9
+      pivot: {x: 0.52455, y: 0.02092}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f7f43854b571a16eca8edeedb3d9494
+      internalID: -5154102336995470442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Ronronar_11
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 501
+        width: 384
+        height: 448
+      alignment: 9
+      pivot: {x: 0.52865, y: 0.02204}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4bcfb24a1ec7b7b8828ac90d9c57bc
+      internalID: -4088043096543440979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Ronronar_12
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 20
+        width: 384
+        height: 453
+      alignment: 9
+      pivot: {x: 0.53125, y: 0.02180}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3a9a6c864f8501a3136ce2a8db4a52
+      internalID: -9063529319758555215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Ronronar_13
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 15
+        width: 385
+        height: 458
+      alignment: 9
+      pivot: {x: 0.53506, y: 0.02156}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f401fafa68e56242f8401418e99da2e
+      internalID: -3101197282017404651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Ronronar_14
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 9
+        width: 386
+        height: 464
+      alignment: 9
+      pivot: {x: 0.53368, y: 0.02128}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1f53ad3842d4e7cc24b35d8bd873a7
+      internalID: -4578713814720318998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Ronronar_15
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 5
+        width: 388
+        height: 468
+      alignment: 9
+      pivot: {x: 0.53093, y: 0.02110}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ff3dc1db34eed774a6c294d43363a4
+      internalID: 309893030009384851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Barao_Ronronar_00: -3253285175984356247
+      Barao_Ronronar_01: -8061288499616252555
+      Barao_Ronronar_02: 316662761258255308
+      Barao_Ronronar_03: 8591370893604473886
+      Barao_Ronronar_04: 2433301581707016628
+      Barao_Ronronar_05: 5899388767965153852
+      Barao_Ronronar_06: 7900496623000898930
+      Barao_Ronronar_07: 8896348917073873341
+      Barao_Ronronar_08: 8508251865027353862
+      Barao_Ronronar_09: 84873412500847270
+      Barao_Ronronar_10: -5154102336995470442
+      Barao_Ronronar_11: -4088043096543440979
+      Barao_Ronronar_12: -9063529319758555215
+      Barao_Ronronar_13: -3101197282017404651
+      Barao_Ronronar_14: -4578713814720318998
+      Barao_Ronronar_15: 309893030009384851
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

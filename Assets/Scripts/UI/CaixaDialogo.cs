@@ -22,17 +22,30 @@ public class CaixaDialogo : MonoBehaviour
     public Text dicaNome;
     public Text dicaTexto;
 
-    Vector2 molduraBase, dicaBase;
+    Vector2 molduraBase, dicaBase, caixaBase;
     Fala ultimaFala;
 
     void Awake()
     {
         if (moldura != null) molduraBase = moldura.anchoredPosition;
+        if (caixa != null) caixaBase = ((RectTransform)caixa.transform).anchoredPosition;
         if (dica != null) dicaBase = ((RectTransform)dica.transform).anchoredPosition;
     }
 
     /// <summary>Ligado ao botão invisível que cobre a caixa.</summary>
     public void Avancar() => Dialogo.Avancar();
+
+    /// <summary>
+    /// Com a câmera parada (luta de chefe) o chão fica no pé da tela: a caixa sobe para baixo da barra
+    /// de vida, senão cobriria a Kat e o chefe. Nas fases normais fica embaixo, onde está na cena.
+    /// </summary>
+    void Posicionar()
+    {
+        var rt = (RectTransform)caixa.transform;
+        var tela = rt.parent as RectTransform;
+        bool emCima = CameraKat.I != null && CameraKat.I.fixa && tela != null;
+        rt.anchoredPosition = emCima ? new Vector2(caixaBase.x, tela.rect.height - 210f - rt.rect.height * 0.5f) : caixaBase;
+    }
 
     void Update()
     {
@@ -46,6 +59,7 @@ public class CaixaDialogo : MonoBehaviour
             if (f != ultimaFala)
             {
                 ultimaFala = f;
+                Posicionar();
                 var s = Dialogo.Retrato(f.quem, f.expressao);
                 retrato.sprite = s;
                 retrato.enabled = s != null;

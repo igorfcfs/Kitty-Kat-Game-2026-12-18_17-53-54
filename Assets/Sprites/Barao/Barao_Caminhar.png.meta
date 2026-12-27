@@ -1,0 +1,548 @@
+fileFormatVersion: 2
+guid: c0fdf902ff2955ce9153668e2a7eea8b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5039668181421439844
+    second: Barao_Caminhar_00
+  - first:
+      213: -8867141451535102404
+    second: Barao_Caminhar_01
+  - first:
+      213: 7525275318154347016
+    second: Barao_Caminhar_02
+  - first:
+      213: 3432428497198701475
+    second: Barao_Caminhar_03
+  - first:
+      213: 6275717522695142801
+    second: Barao_Caminhar_04
+  - first:
+      213: 8341713443285901260
+    second: Barao_Caminhar_05
+  - first:
+      213: -4384609392425266558
+    second: Barao_Caminhar_06
+  - first:
+      213: -7955667134503863482
+    second: Barao_Caminhar_07
+  - first:
+      213: 4584181850486338305
+    second: Barao_Caminhar_08
+  - first:
+      213: 8320840894002867051
+    second: Barao_Caminhar_09
+  - first:
+      213: -4208701049115524173
+    second: Barao_Caminhar_10
+  - first:
+      213: 3691038294442768400
+    second: Barao_Caminhar_11
+  - first:
+      213: 8170135947619301110
+    second: Barao_Caminhar_12
+  - first:
+      213: -5281472817283112664
+    second: Barao_Caminhar_13
+  - first:
+      213: 1520072001359601689
+    second: Barao_Caminhar_14
+  - first:
+      213: 8309470297650231130
+    second: Barao_Caminhar_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 62.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Barao_Caminhar_00
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1224
+        width: 381
+        height: 400
+      alignment: 9
+      pivot: {x: 0.51969, y: 0.02469}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49c43ab519ce359d270ce9f4a3bc592c
+      internalID: 5039668181421439844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Caminhar_01
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 1225
+        width: 389
+        height: 399
+      alignment: 9
+      pivot: {x: 0.52442, y: 0.01974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df8ec1f8b5eca4799de8757f8a5e9587
+      internalID: -8867141451535102404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Caminhar_02
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 1228
+        width: 395
+        height: 396
+      alignment: 9
+      pivot: {x: 0.52405, y: 0.01231}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccdc625188ad54426a19b24a492a61d0
+      internalID: 7525275318154347016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Caminhar_03
+      rect:
+        serializedVersion: 2
+        x: 1181
+        y: 1226
+        width: 400
+        height: 398
+      alignment: 9
+      pivot: {x: 0.52250, y: 0.01225}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc67127d4ac93d333f5e3ae8c2d229c
+      internalID: 3432428497198701475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Caminhar_04
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 821
+        width: 402
+        height: 399
+      alignment: 9
+      pivot: {x: 0.51990, y: 0.01222}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6766d348751ba79a572f2ac4bbb72643
+      internalID: 6275717522695142801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Caminhar_05
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 821
+        width: 402
+        height: 399
+      alignment: 9
+      pivot: {x: 0.51741, y: 0.01222}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7740ba8e699e8ec5ea5ba7183728cf5
+      internalID: 8341713443285901260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Caminhar_06
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 823
+        width: 399
+        height: 397
+      alignment: 9
+      pivot: {x: 0.51128, y: 0.01228}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a072058dda801dbff489c3104bc1d7db
+      internalID: -4384609392425266558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Caminhar_07
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 825
+        width: 394
+        height: 395
+      alignment: 9
+      pivot: {x: 0.50508, y: 0.01234}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e21b67adad174d0e3637029346147992
+      internalID: -7955667134503863482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Caminhar_08
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 417
+        width: 385
+        height: 400
+      alignment: 9
+      pivot: {x: 0.49870, y: 0.02469}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e143f270b0ee8d6be0367d06a6b42ae7
+      internalID: 4584181850486338305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Caminhar_09
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 416
+        width: 374
+        height: 401
+      alignment: 9
+      pivot: {x: 0.48930, y: 0.02463}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23f4c97aa6db96833b3c4c69062525e5
+      internalID: 8320840894002867051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Caminhar_10
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 415
+        width: 365
+        height: 402
+      alignment: 9
+      pivot: {x: 0.48493, y: 0.02456}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc87563b1c85d0ca418d249d9d357b34
+      internalID: -4208701049115524173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Caminhar_11
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 413
+        width: 357
+        height: 404
+      alignment: 9
+      pivot: {x: 0.48179, y: 0.02444}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4e406ea0ec87c72b20867eecd98632e
+      internalID: 3691038294442768400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Caminhar_12
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 4
+        width: 354
+        height: 405
+      alignment: 9
+      pivot: {x: 0.48588, y: 0.02438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a32bbbc2bd9a016989c651954eaf9b
+      internalID: 8170135947619301110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Caminhar_13
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 4
+        width: 358
+        height: 405
+      alignment: 9
+      pivot: {x: 0.49441, y: 0.02438}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc4da2ee6ca8a5d46e145fcd4accc34e
+      internalID: -5281472817283112664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Caminhar_14
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 5
+        width: 364
+        height: 404
+      alignment: 9
+      pivot: {x: 0.50275, y: 0.02444}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c2c9590f2c59d661809a587869c2f5
+      internalID: 1520072001359601689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_Caminhar_15
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 8
+        width: 372
+        height: 401
+      alignment: 9
+      pivot: {x: 0.51344, y: 0.02463}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48fe6324088374151129875b31557b6
+      internalID: 8309470297650231130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Barao_Caminhar_00: 5039668181421439844
+      Barao_Caminhar_01: -8867141451535102404
+      Barao_Caminhar_02: 7525275318154347016
+      Barao_Caminhar_03: 3432428497198701475
+      Barao_Caminhar_04: 6275717522695142801
+      Barao_Caminhar_05: 8341713443285901260
+      Barao_Caminhar_06: -4384609392425266558
+      Barao_Caminhar_07: -7955667134503863482
+      Barao_Caminhar_08: 4584181850486338305
+      Barao_Caminhar_09: 8320840894002867051
+      Barao_Caminhar_10: -4208701049115524173
+      Barao_Caminhar_11: 3691038294442768400
+      Barao_Caminhar_12: 8170135947619301110
+      Barao_Caminhar_13: -5281472817283112664
+      Barao_Caminhar_14: 1520072001359601689
+      Barao_Caminhar_15: 8309470297650231130
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

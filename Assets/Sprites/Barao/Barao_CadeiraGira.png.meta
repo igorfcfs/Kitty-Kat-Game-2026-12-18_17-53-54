@@ -1,0 +1,340 @@
+fileFormatVersion: 2
+guid: 9d1b3164a38491cd0f569d4569e28180
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3667269534644201255
+    second: Barao_CadeiraGira_00
+  - first:
+      213: 3402116830954239157
+    second: Barao_CadeiraGira_01
+  - first:
+      213: -8591398485856593637
+    second: Barao_CadeiraGira_02
+  - first:
+      213: -9205934357511414878
+    second: Barao_CadeiraGira_03
+  - first:
+      213: 3283594164362787049
+    second: Barao_CadeiraGira_04
+  - first:
+      213: 287647762617368733
+    second: Barao_CadeiraGira_05
+  - first:
+      213: 5473097539969212295
+    second: Barao_CadeiraGira_06
+  - first:
+      213: 7795761201303527608
+    second: Barao_CadeiraGira_07
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 62.5
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Barao_CadeiraGira_00
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 405
+        width: 336
+        height: 395
+      alignment: 9
+      pivot: {x: 0.49554, y: 0.01671}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 073e7182cb7721d361631358b1d2d786
+      internalID: -3667269534644201255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_CadeiraGira_01
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 405
+        width: 362
+        height: 395
+      alignment: 9
+      pivot: {x: 0.48481, y: 0.02177}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef8efd363930f284c6d7be735bb6e230
+      internalID: 3402116830954239157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_CadeiraGira_02
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 412
+        width: 225
+        height: 388
+      alignment: 9
+      pivot: {x: 0.54444, y: 0.02216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50aff85fdb275f30a606d1e0218c7a19
+      internalID: -8591398485856593637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_CadeiraGira_03
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 422
+        width: 351
+        height: 378
+      alignment: 9
+      pivot: {x: 0.50000, y: 0.02011}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67cfdb2dcc133393b7a9597f49b36a2e
+      internalID: -9205934357511414878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_CadeiraGira_04
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 26
+        width: 336
+        height: 375
+      alignment: 9
+      pivot: {x: 0.49554, y: 0.02560}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7d0be318b8b97dd9afe962a96b2dfbb
+      internalID: 3283594164362787049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_CadeiraGira_05
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 23
+        width: 351
+        height: 378
+      alignment: 9
+      pivot: {x: 0.50000, y: 0.02011}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b012db51c25e01fd266e5409f0893de
+      internalID: 287647762617368733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_CadeiraGira_06
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 13
+        width: 225
+        height: 388
+      alignment: 9
+      pivot: {x: 0.45556, y: 0.02216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b72075c215e3f9bf123f751fab141be
+      internalID: 5473097539969212295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Barao_CadeiraGira_07
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 6
+        width: 351
+        height: 395
+      alignment: 9
+      pivot: {x: 0.50000, y: 0.02177}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e175d207b8d4c883bf5c6be19b1c6dd4
+      internalID: 7795761201303527608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Barao_CadeiraGira_00: -3667269534644201255
+      Barao_CadeiraGira_01: 3402116830954239157
+      Barao_CadeiraGira_02: -8591398485856593637
+      Barao_CadeiraGira_03: -9205934357511414878
+      Barao_CadeiraGira_04: 3283594164362787049
+      Barao_CadeiraGira_05: 287647762617368733
+      Barao_CadeiraGira_06: 5473097539969212295
+      Barao_CadeiraGira_07: 7795761201303527608
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

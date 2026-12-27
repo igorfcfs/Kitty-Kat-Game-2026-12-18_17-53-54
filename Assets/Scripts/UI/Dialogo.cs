@@ -70,6 +70,14 @@ public static class Dialogo
         dicaAte = 0f;
     }
 
+    /// <summary>O projeto entra em Play sem recarregar os scripts: sem isto, a fala aberta no Play anterior volta.</summary>
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    static void Zerar()
+    {
+        Fechar();
+        aoFim = null;
+    }
+
     /// <summary>Chamado pela caixa de diálogo a cada quadro (tempo real, funciona com o jogo pausado).</summary>
     public static void Atualizar()
     {
