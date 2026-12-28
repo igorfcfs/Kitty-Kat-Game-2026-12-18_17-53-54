@@ -1,0 +1,4 @@
+# arquivos pequenos da página: ficam direto no git, sem LFS
+*.jpg -filter -diff -merge binary
+*.png -filter -diff -merge binary
+*.ttf -filter -diff -merge binary

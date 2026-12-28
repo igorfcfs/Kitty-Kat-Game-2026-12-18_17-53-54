@@ -14,6 +14,12 @@ public class MenuTitulo : MonoBehaviour
     {
         Time.timeScale = 1f;
         if (opcoes != null) opcoes.gameObject.SetActive(false);
+#if UNITY_WEBGL && !UNITY_EDITOR
+        // no navegador se sai fechando a aba: o botão SAIR some
+        foreach (var b in menu.GetComponentsInChildren<Button>(true))
+            for (int i = 0; i < b.onClick.GetPersistentEventCount(); i++)
+                if (b.onClick.GetPersistentMethodName(i) == nameof(Sair)) b.gameObject.SetActive(false);
+#endif
         Selecionar(botaoJogar);
     }
 

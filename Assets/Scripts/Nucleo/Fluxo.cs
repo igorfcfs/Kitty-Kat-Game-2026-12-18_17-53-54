@@ -51,7 +51,7 @@ public static class Fluxo
     {
 #if UNITY_EDITOR
         UnityEditor.EditorApplication.isPlaying = false;
-#else
+#elif !UNITY_WEBGL // no navegador não há o que fechar: sair travaria o jogo na página
         Application.Quit();
 #endif
     }

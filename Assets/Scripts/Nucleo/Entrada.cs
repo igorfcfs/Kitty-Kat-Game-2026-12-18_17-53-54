@@ -61,7 +61,9 @@ public static class Entrada
         modoVistoEm = pularEm = socoEm = chuteEm = -1;
         Toque(0f, false, false, false, false, false);
         // sem isto o celular roda os menus a 30 quadros por segundo
+#if !UNITY_WEBGL || UNITY_EDITOR
         if (Application.isMobilePlatform) Application.targetFrameRate = 60;
+#endif
     }
 
     // ------------------------------------------------------------------ jogo
