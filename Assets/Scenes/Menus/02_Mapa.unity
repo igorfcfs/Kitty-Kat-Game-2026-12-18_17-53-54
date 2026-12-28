@@ -474,6 +474,7 @@ GameObject:
   - component: {fileID: 181759291}
   - component: {fileID: 181759290}
   - component: {fileID: 181759292}
+  - component: {fileID: 181759295}
   m_Layer: 5
   m_Name: Botao Titulo
   m_TagString: Untagged
@@ -612,6 +613,18 @@ RectTransform:
   m_AnchoredPosition: {x: 170, y: -70}
   m_SizeDelta: {x: 280, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &181759295
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 181759289}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edbdbfbe5b71be34bb7f5454bcf73d33, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AreaSegura
 --- !u!1 &187262157
 GameObject:
   m_ObjectHideFlags: 0
@@ -1380,6 +1393,7 @@ GameObject:
   - component: {fileID: 426394958}
   - component: {fileID: 426394960}
   - component: {fileID: 426394959}
+  - component: {fileID: 426394961}
   m_Layer: 5
   m_Name: Placa do titulo
   m_TagString: Untagged
@@ -1402,10 +1416,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1678138116}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 1}
-  m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 0, y: -65}
-  m_SizeDelta: {x: 700, y: 100}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 585, y: -70}
+  m_SizeDelta: {x: 490, y: 90}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &426394959
 MonoBehaviour:
@@ -1445,6 +1459,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 426394957}
   m_CullTransparentMesh: 1
+--- !u!114 &426394961
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 426394957}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edbdbfbe5b71be34bb7f5454bcf73d33, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AreaSegura
 --- !u!1 &441219858
 GameObject:
   m_ObjectHideFlags: 0
@@ -5498,6 +5524,8 @@ GameObject:
   - component: {fileID: 1423859813}
   - component: {fileID: 1423859812}
   - component: {fileID: 1423859811}
+  - component: {fileID: 1423859815}
+  - component: {fileID: 1423859814}
   m_Layer: 5
   m_Name: Ajuda de controles
   m_TagString: Untagged
@@ -5582,6 +5610,31 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1423859809}
   m_CullTransparentMesh: 1
+--- !u!114 &1423859814
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1423859809}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edbdbfbe5b71be34bb7f5454bcf73d33, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AreaSegura
+--- !u!114 &1423859815
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1423859809}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25545466c9a0d474e9bdd4aced753e38, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextoPorAparelho
+  textoToque: Toque em uma fase para entrar
 --- !u!1 &1441759840
 GameObject:
   m_ObjectHideFlags: 0
@@ -6249,7 +6302,7 @@ MonoBehaviour:
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 1920, y: 1080}
-  m_ScreenMatchMode: 0
+  m_ScreenMatchMode: 1
   m_MatchWidthOrHeight: 1
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
@@ -6319,6 +6372,7 @@ GameObject:
   - component: {fileID: 1711596310}
   - component: {fileID: 1711596309}
   - component: {fileID: 1711596308}
+  - component: {fileID: 1711596311}
   m_Layer: 5
   m_Name: Titulo
   m_TagString: Untagged
@@ -6341,10 +6395,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 1678138116}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 1}
-  m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: 0, y: -65}
-  m_SizeDelta: {x: 1200, y: 100}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 585, y: -70}
+  m_SizeDelta: {x: 490, y: 90}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1711596308
 MonoBehaviour:
@@ -6383,7 +6437,7 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: 12b5d0e2f9d140c45ad9cb1dea00ede5, type: 3}
-    m_FontSize: 60
+    m_FontSize: 48
     m_FontStyle: 0
     m_BestFit: 0
     m_MinSize: 10
@@ -6403,6 +6457,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1711596306}
   m_CullTransparentMesh: 1
+--- !u!114 &1711596311
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1711596306}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edbdbfbe5b71be34bb7f5454bcf73d33, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AreaSegura
 --- !u!1 &1730265619
 GameObject:
   m_ObjectHideFlags: 0

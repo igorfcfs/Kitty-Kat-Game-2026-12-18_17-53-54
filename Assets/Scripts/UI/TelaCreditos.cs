@@ -25,7 +25,7 @@ public class TelaCreditos : MonoBehaviour
         float t = Time.unscaledTime - inicio;
         rolagem.anchoredPosition = basePos + Vector2.up * t * velocidade;
         if (katDourada != null && Progresso.KatDourada && t > 24f && !katDourada.activeSelf) katDourada.SetActive(true);
-        if ((t > 4f && (Entrada.Confirmar || Entrada.PausaApertou)) || t > duracao) VoltarAoMapa();
+        if ((t > 4f && (Entrada.Confirmar || Entrada.PausaApertou || Entrada.TocouNaTela)) || t > duracao) VoltarAoMapa();
     }
 
     public void VoltarAoMapa()

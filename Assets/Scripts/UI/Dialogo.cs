@@ -44,7 +44,8 @@ public static class Dialogo
     public static void Mostrar(Action fim, params Fala[] lista)
     {
         if (lista == null || lista.Length == 0) { fim?.Invoke(); return; }
-        falas = lista;
+        // no celular as instruções falam dos botões da tela, não do teclado
+        falas = Entrada.ModoToque ? Array.ConvertAll(lista, f => new Fala(f.quem, ParaToque(f.texto), f.expressao)) : lista;
         indice = 0;
         letras = 0f;
         aoFim = fim;
@@ -54,10 +55,16 @@ public static class Dialogo
         ultimoSom = 0;
     }
 
+    /// <summary>Troca os trechos que citam teclas pelos botões da tela. Texto sem esses trechos fica igual.</summary>
+    static string ParaToque(string texto) => texto
+        .Replace("as setas (ou A e D)", "os botões de seta")
+        .Replace("PULAR (Espaço)", "PULAR")
+        .Replace("Soco: J ou Z. Chute voador: K ou X.", "Toque em SOCO ou em CHUTE para atacar.");
+
     public static void Dica(string quem, string texto, float duracao = 4f)
     {
         dicaQuem = quem;
-        dicaTexto = texto;
+        dicaTexto = Entrada.ModoToque ? ParaToque(texto) : texto;
         dicaDesde = Time.unscaledTime;
         dicaAte = Time.unscaledTime + duracao;
         Som.Tocar("fala", Tom(quem), 0.6f);

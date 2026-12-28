@@ -57,7 +57,7 @@ public class CenaQuadros : MonoBehaviour
         float t = Time.unscaledTime - desde;
         if (q.objeto != null) q.objeto.alpha = Mathf.Clamp01(t / 0.4f);
         if (Entrada.PausaApertou && t > 0.3f) { Pular(); return; }
-        if ((q.falas == null || q.falas.Length == 0) && (t > q.duracao || (t > 0.5f && Entrada.Confirmar))) Proximo();
+        if ((q.falas == null || q.falas.Length == 0) && (t > q.duracao || (t > 0.5f && (Entrada.Confirmar || Entrada.TocouNaTela)))) Proximo();
     }
 
     /// <summary>Botão "Pular cena" (e tecla Esc).</summary>

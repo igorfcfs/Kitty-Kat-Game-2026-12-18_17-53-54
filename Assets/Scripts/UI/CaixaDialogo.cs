@@ -47,6 +47,18 @@ public class CaixaDialogo : MonoBehaviour
         rt.anchoredPosition = emCima ? new Vector2(caixaBase.x, tela.rect.height - 210f - rt.rect.height * 0.5f) : caixaBase;
     }
 
+    /// <summary>No canto direito ficam os botões de toque: no celular a dica vai para o meio, entre os dois grupos.</summary>
+    Vector2 PosicaoDaDica()
+    {
+        var rt = (RectTransform)dica.transform;
+        rt.localScale = Vector3.one;
+        if (!Entrada.ModoToque || GerenteFase.I == null || !(rt.parent is RectTransform tela)) return dicaBase;
+        const float setas = 620f, golpes = 710f; // largura de cada grupo de botões
+        float vao = tela.rect.width - setas - golpes;
+        rt.localScale = Vector3.one * Mathf.Min(1f, vao / rt.rect.width);
+        return new Vector2(-golpes - vao * 0.5f, dicaBase.y);
+    }
+
     void Update()
     {
         Dialogo.Atualizar();
@@ -83,7 +95,7 @@ public class CaixaDialogo : MonoBehaviour
             {
                 float k = Mathf.Clamp01((agora - Dialogo.DicaDesde) / 0.2f) * Mathf.Clamp01((Dialogo.DicaAte - agora) / 0.3f);
                 dica.alpha = k;
-                ((RectTransform)dica.transform).anchoredPosition = dicaBase + Vector2.down * (1f - k) * 60f;
+                ((RectTransform)dica.transform).anchoredPosition = PosicaoDaDica() + Vector2.down * (1f - k) * 60f;
                 if (dicaNome.text != Dialogo.DicaQuem)
                 {
                     dicaNome.text = Dialogo.DicaQuem;

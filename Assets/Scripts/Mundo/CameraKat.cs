@@ -27,6 +27,7 @@ public class CameraKat : MonoBehaviour
     float tremerAte, forcaTremor;
     float maiorY = float.NegativeInfinity;
     bool pularLerp;
+    float chaoDaArena = float.PositiveInfinity, yArena;
 
     void Awake()
     {
@@ -65,6 +66,8 @@ public class CameraKat : MonoBehaviour
     {
         fixa = true;
         posFixa = pos;
+        yArena = pos.y;
+        chaoDaArena = float.PositiveInfinity;
     }
 
     /// <summary>Estica o fundo (filho da câmera) para cobrir a tela inteira, com folga.</summary>
@@ -78,12 +81,24 @@ public class CameraKat : MonoBehaviour
         fundo.transform.localScale = new Vector3(esc, esc, 1f);
     }
 
+    /// <summary>
+    /// No celular os botões ocupam o pé da tela: a câmera parada desce até o chão da arena ficar acima deles
+    /// (3 unidades, como nas fases). No computador fica onde está na cena.
+    /// </summary>
+    float AlturaNaArena()
+    {
+        var k = alvo != null ? alvo.GetComponent<KatController>() : null;
+        if (k != null && k.NoChao) chaoDaArena = Mathf.Min(chaoDaArena, k.Pos.y);
+        return Entrada.ModoToque ? Mathf.Min(posFixa.y, chaoDaArena + cam.orthographicSize - 3f) : posFixa.y;
+    }
+
     void LateUpdate()
     {
         Vector3 pos;
         if (fixa)
         {
             pos = posFixa;
+            pos.y = yArena = Mathf.MoveTowards(yArena, AlturaNaArena(), Time.unscaledDeltaTime * 6f);
         }
         else if (alvo != null)
         {
@@ -94,6 +109,8 @@ public class CameraKat : MonoBehaviour
             if (a.y < foco.y - folga.y) foco.y = a.y + folga.y;
 
             var k = alvo.GetComponent<KatController>();
+            // no celular, com a Kat no chão, a altura volta ao normal: a folga do pulo deixava o chão atrás dos botões
+            if (k != null && k.NoChao && Entrada.ModoToque) foco.y = Mathf.MoveTowards(foco.y, a.y, Time.deltaTime * 4f);
             if (k != null && Mathf.Abs(k.Vel.x) > 0.5f)
                 frente = Mathf.MoveTowards(frente, (k.OlhandoDireita ? 1f : -1f) * olharAFrente, Time.deltaTime * 4f);
 

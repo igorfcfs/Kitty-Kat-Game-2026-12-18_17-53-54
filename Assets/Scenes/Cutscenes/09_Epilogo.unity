@@ -651,6 +651,7 @@ GameObject:
   - component: {fileID: 597190848}
   - component: {fileID: 597190847}
   - component: {fileID: 597190846}
+  - component: {fileID: 597190849}
   m_Layer: 5
   m_Name: Texto
   m_TagString: Untagged
@@ -735,6 +736,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 597190844}
   m_CullTransparentMesh: 1
+--- !u!114 &597190849
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 597190844}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25545466c9a0d474e9bdd4aced753e38, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TextoPorAparelho
+  textoToque: Pular
 --- !u!1 &645240897
 GameObject:
   m_ObjectHideFlags: 0
@@ -1456,6 +1470,7 @@ GameObject:
   - component: {fileID: 1276739014}
   - component: {fileID: 1276739013}
   - component: {fileID: 1276739012}
+  - component: {fileID: 1276739016}
   m_Layer: 5
   m_Name: Botao Pular
   m_TagString: Untagged
@@ -1594,6 +1609,18 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1276739010}
   m_CullTransparentMesh: 1
+--- !u!114 &1276739016
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1276739010}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edbdbfbe5b71be34bb7f5454bcf73d33, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AreaSegura
 --- !u!1 &1332163316
 GameObject:
   m_ObjectHideFlags: 0
@@ -2250,7 +2277,7 @@ MonoBehaviour:
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
   m_ReferenceResolution: {x: 1920, y: 1080}
-  m_ScreenMatchMode: 0
+  m_ScreenMatchMode: 1
   m_MatchWidthOrHeight: 1
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96

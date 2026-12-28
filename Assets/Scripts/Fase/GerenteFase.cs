@@ -97,6 +97,12 @@ public class GerenteFase : MonoBehaviour
         }
     }
 
+    /// <summary>Celular: ligação, notificação ou troca de aplicativo pausa a fase.</summary>
+    void OnApplicationPause(bool saiu)
+    {
+        if (saiu && Application.isMobilePlatform) Pausar();
+    }
+
     void Update()
     {
         Efeitos.AtualizarHitStop();
@@ -115,7 +121,7 @@ public class GerenteFase : MonoBehaviour
                 if (Entrada.PausaApertou && t > 0.2f && (ui == null || !ui.OpcoesAbertas) && PainelOpcoes.FechouNoQuadro != Time.frameCount) Retomar();
                 break;
             case Estado.Soneca:
-                if (t > 2.5f || (t > 0.6f && (Entrada.PularApertou || Entrada.Confirmar))) AcordarDaSoneca();
+                if (t > 2.5f || (t > 0.6f && (Entrada.PularApertou || Entrada.Confirmar || Entrada.TocouNaTela))) AcordarDaSoneca();
                 break;
             case Estado.Resultado:
                 if (t > 1.8f && (Entrada.Confirmar || Entrada.PularApertou)) Continuar();
