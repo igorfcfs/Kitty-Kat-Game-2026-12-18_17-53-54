@@ -170,11 +170,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 4
-        y: 1619
-        width: 339
-        height: 401
+        y: 878
+        width: 359
+        height: 418
       alignment: 9
-      pivot: {x: 0.44543, y: 0.02463}
+      pivot: {x: 0.39610, y: 0.02344}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -191,12 +191,12 @@ TextureImporter:
       name: Barao_Chicote_01
       rect:
         serializedVersion: 2
-        x: 347
-        y: 1620
-        width: 338
-        height: 400
+        x: 367
+        y: 877
+        width: 362
+        height: 419
       alignment: 9
-      pivot: {x: 0.44379, y: 0.02469}
+      pivot: {x: 0.38453, y: 0.02339}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -213,12 +213,12 @@ TextureImporter:
       name: Barao_Chicote_02
       rect:
         serializedVersion: 2
-        x: 689
-        y: 1624
-        width: 336
-        height: 396
+        x: 733
+        y: 876
+        width: 367
+        height: 420
       alignment: 9
-      pivot: {x: 0.44048, y: 0.02494}
+      pivot: {x: 0.35749, y: 0.02333}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -235,12 +235,12 @@ TextureImporter:
       name: Barao_Chicote_03
       rect:
         serializedVersion: 2
-        x: 1029
-        y: 1627
-        width: 333
-        height: 393
+        x: 1104
+        y: 876
+        width: 370
+        height: 420
       alignment: 9
-      pivot: {x: 0.43844, y: 0.02513}
+      pivot: {x: 0.33027, y: 0.03048}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -257,12 +257,12 @@ TextureImporter:
       name: Barao_Chicote_04
       rect:
         serializedVersion: 2
-        x: 4
-        y: 1223
-        width: 333
-        height: 392
+        x: 1478
+        y: 875
+        width: 373
+        height: 421
       alignment: 9
-      pivot: {x: 0.43844, y: 0.02519}
+      pivot: {x: 0.31957, y: 0.03515}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -279,12 +279,12 @@ TextureImporter:
       name: Barao_Chicote_05
       rect:
         serializedVersion: 2
-        x: 341
-        y: 1227
-        width: 329
-        height: 388
+        x: 1855
+        y: 876
+        width: 371
+        height: 420
       alignment: 9
-      pivot: {x: 0.43465, y: 0.02545}
+      pivot: {x: 0.31051, y: 0.03524}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -301,12 +301,12 @@ TextureImporter:
       name: Barao_Chicote_06
       rect:
         serializedVersion: 2
-        x: 674
-        y: 1231
-        width: 326
-        height: 384
+        x: 2230
+        y: 876
+        width: 370
+        height: 420
       alignment: 9
-      pivot: {x: 0.42945, y: 0.02311}
+      pivot: {x: 0.30054, y: 0.04000}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -323,12 +323,12 @@ TextureImporter:
       name: Barao_Chicote_07
       rect:
         serializedVersion: 2
-        x: 1004
-        y: 1221
-        width: 380
-        height: 394
+        x: 4
+        y: 452
+        width: 502
+        height: 419
       alignment: 9
-      pivot: {x: 0.50526, y: 0.02506}
+      pivot: {x: 0.59801, y: 0.02339}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -345,12 +345,12 @@ TextureImporter:
       name: Barao_Chicote_08
       rect:
         serializedVersion: 2
-        x: 4
-        y: 812
-        width: 507
-        height: 405
+        x: 510
+        y: 430
+        width: 644
+        height: 441
       alignment: 9
-      pivot: {x: 0.62327, y: 0.02438}
+      pivot: {x: 0.73478, y: 0.07664}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -367,12 +367,12 @@ TextureImporter:
       name: Barao_Chicote_09
       rect:
         serializedVersion: 2
-        x: 515
-        y: 817
-        width: 555
-        height: 400
+        x: 1158
+        y: 447
+        width: 580
+        height: 424
       alignment: 9
-      pivot: {x: 0.65946, y: 0.02469}
+      pivot: {x: 0.70552, y: 0.03962}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -389,12 +389,12 @@ TextureImporter:
       name: Barao_Chicote_10
       rect:
         serializedVersion: 2
-        x: 1074
-        y: 821
-        width: 548
-        height: 396
+        x: 1742
+        y: 433
+        width: 571
+        height: 438
       alignment: 9
-      pivot: {x: 0.65511, y: 0.02494}
+      pivot: {x: 0.70088, y: 0.07032}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -411,12 +411,12 @@ TextureImporter:
       name: Barao_Chicote_11
       rect:
         serializedVersion: 2
-        x: 4
-        y: 413
-        width: 525
-        height: 395
+        x: 2317
+        y: 453
+        width: 584
+        height: 418
       alignment: 9
-      pivot: {x: 0.64190, y: 0.02500}
+      pivot: {x: 0.70753, y: 0.02344}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -433,12 +433,12 @@ TextureImporter:
       name: Barao_Chicote_12
       rect:
         serializedVersion: 2
-        x: 533
-        y: 413
-        width: 507
-        height: 395
+        x: 4
+        y: 7
+        width: 574
+        height: 419
       alignment: 9
-      pivot: {x: 0.62919, y: 0.02500}
+      pivot: {x: 0.69721, y: 0.02339}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -455,12 +455,12 @@ TextureImporter:
       name: Barao_Chicote_13
       rect:
         serializedVersion: 2
-        x: 1044
-        y: 412
-        width: 419
-        height: 396
+        x: 582
+        y: 6
+        width: 444
+        height: 420
       alignment: 9
-      pivot: {x: 0.55370, y: 0.02494}
+      pivot: {x: 0.56126, y: 0.02571}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -477,12 +477,12 @@ TextureImporter:
       name: Barao_Chicote_14
       rect:
         serializedVersion: 2
-        x: 4
-        y: 11
-        width: 376
-        height: 397
+        x: 1030
+        y: 6
+        width: 352
+        height: 420
       alignment: 9
-      pivot: {x: 0.50798, y: 0.02487}
+      pivot: {x: 0.39261, y: 0.02571}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -499,12 +499,12 @@ TextureImporter:
       name: Barao_Chicote_15
       rect:
         serializedVersion: 2
-        x: 384
-        y: 11
-        width: 365
-        height: 397
+        x: 1386
+        y: 7
+        width: 356
+        height: 419
       alignment: 9
-      pivot: {x: 0.49315, y: 0.02487}
+      pivot: {x: 0.39101, y: 0.02339}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -521,12 +521,12 @@ TextureImporter:
       name: Barao_Chicote_16
       rect:
         serializedVersion: 2
-        x: 753
-        y: 8
-        width: 348
-        height: 400
+        x: 1746
+        y: 7
+        width: 358
+        height: 419
       alignment: 9
-      pivot: {x: 0.46264, y: 0.02469}
+      pivot: {x: 0.38883, y: 0.02578}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -543,12 +543,12 @@ TextureImporter:
       name: Barao_Chicote_17
       rect:
         serializedVersion: 2
-        x: 1105
+        x: 2108
         y: 7
-        width: 339
-        height: 401
+        width: 358
+        height: 419
       alignment: 9
-      pivot: {x: 0.44543, y: 0.02463}
+      pivot: {x: 0.39441, y: 0.02339}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []

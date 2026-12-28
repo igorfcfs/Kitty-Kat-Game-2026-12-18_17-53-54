@@ -158,11 +158,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 4
-        y: 815
-        width: 349
-        height: 401
+        y: 862
+        width: 359
+        height: 418
       alignment: 9
-      pivot: {x: 0.46132, y: 0.02463}
+      pivot: {x: 0.39610, y: 0.02344}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -179,12 +179,12 @@ TextureImporter:
       name: Barao_Soco_01
       rect:
         serializedVersion: 2
-        x: 357
-        y: 815
-        width: 335
-        height: 401
+        x: 367
+        y: 861
+        width: 365
+        height: 419
       alignment: 9
-      pivot: {x: 0.44179, y: 0.02463}
+      pivot: {x: 0.38411, y: 0.02339}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -201,12 +201,12 @@ TextureImporter:
       name: Barao_Soco_02
       rect:
         serializedVersion: 2
-        x: 696
-        y: 818
-        width: 318
-        height: 398
+        x: 736
+        y: 859
+        width: 374
+        height: 421
       alignment: 9
-      pivot: {x: 0.41824, y: 0.02481}
+      pivot: {x: 0.35348, y: 0.02328}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -223,12 +223,12 @@ TextureImporter:
       name: Barao_Soco_03
       rect:
         serializedVersion: 2
-        x: 1018
-        y: 822
-        width: 313
-        height: 394
+        x: 1114
+        y: 858
+        width: 379
+        height: 422
       alignment: 9
-      pivot: {x: 0.41534, y: 0.02506}
+      pivot: {x: 0.33562, y: 0.02559}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -245,12 +245,12 @@ TextureImporter:
       name: Barao_Soco_04
       rect:
         serializedVersion: 2
-        x: 1335
-        y: 823
-        width: 311
-        height: 393
+        x: 1497
+        y: 857
+        width: 381
+        height: 423
       alignment: 9
-      pivot: {x: 0.41479, y: 0.02513}
+      pivot: {x: 0.32861, y: 0.02790}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -267,12 +267,12 @@ TextureImporter:
       name: Barao_Soco_05
       rect:
         serializedVersion: 2
-        x: 1650
-        y: 827
-        width: 308
-        height: 389
+        x: 4
+        y: 427
+        width: 382
+        height: 426
       alignment: 9
-      pivot: {x: 0.41558, y: 0.02539}
+      pivot: {x: 0.31466, y: 0.03239}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -289,12 +289,12 @@ TextureImporter:
       name: Barao_Soco_06
       rect:
         serializedVersion: 2
-        x: 4
-        y: 413
-        width: 418
-        height: 398
+        x: 390
+        y: 432
+        width: 378
+        height: 421
       alignment: 9
-      pivot: {x: 0.55024, y: 0.02481}
+      pivot: {x: 0.35767, y: 0.02328}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -311,12 +311,12 @@ TextureImporter:
       name: Barao_Soco_07
       rect:
         serializedVersion: 2
-        x: 426
-        y: 409
-        width: 459
-        height: 402
+        x: 772
+        y: 439
+        width: 458
+        height: 414
       alignment: 9
-      pivot: {x: 0.57952, y: 0.02456}
+      pivot: {x: 0.66856, y: 0.02850}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -333,12 +333,12 @@ TextureImporter:
       name: Barao_Soco_08
       rect:
         serializedVersion: 2
-        x: 889
-        y: 416
-        width: 452
-        height: 395
+        x: 1234
+        y: 438
+        width: 448
+        height: 415
       alignment: 9
-      pivot: {x: 0.57743, y: 0.02500}
+      pivot: {x: 0.65446, y: 0.02843}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -355,12 +355,12 @@ TextureImporter:
       name: Barao_Soco_09
       rect:
         serializedVersion: 2
-        x: 1345
-        y: 418
-        width: 448
-        height: 393
+        x: 4
+        y: 8
+        width: 399
+        height: 415
       alignment: 9
-      pivot: {x: 0.57589, y: 0.02513}
+      pivot: {x: 0.59699, y: 0.02602}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -377,12 +377,12 @@ TextureImporter:
       name: Barao_Soco_10
       rect:
         serializedVersion: 2
-        x: 4
-        y: 14
-        width: 434
-        height: 391
+        x: 407
+        y: 8
+        width: 388
+        height: 415
       alignment: 9
-      pivot: {x: 0.56221, y: 0.02526}
+      pivot: {x: 0.57268, y: 0.02602}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -399,12 +399,12 @@ TextureImporter:
       name: Barao_Soco_11
       rect:
         serializedVersion: 2
-        x: 442
-        y: 9
-        width: 396
-        height: 396
+        x: 799
+        y: 6
+        width: 363
+        height: 417
       alignment: 9
-      pivot: {x: 0.52020, y: 0.02494}
+      pivot: {x: 0.49366, y: 0.02590}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -421,12 +421,12 @@ TextureImporter:
       name: Barao_Soco_12
       rect:
         serializedVersion: 2
-        x: 842
+        x: 1166
         y: 5
-        width: 362
-        height: 400
+        width: 358
+        height: 418
       alignment: 9
-      pivot: {x: 0.47790, y: 0.02469}
+      pivot: {x: 0.43073, y: 0.02344}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -443,12 +443,12 @@ TextureImporter:
       name: Barao_Soco_13
       rect:
         serializedVersion: 2
-        x: 1208
-        y: 4
-        width: 349
-        height: 401
+        x: 1528
+        y: 5
+        width: 357
+        height: 418
       alignment: 9
-      pivot: {x: 0.46132, y: 0.02463}
+      pivot: {x: 0.39832, y: 0.02344}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []

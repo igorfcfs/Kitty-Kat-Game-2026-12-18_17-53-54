@@ -152,11 +152,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 4
-        y: 1228
-        width: 394
-        height: 400
+        y: 861
+        width: 358
+        height: 419
       alignment: 9
-      pivot: {x: 0.52284, y: 0.02469}
+      pivot: {x: 0.39721, y: 0.02339}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -173,12 +173,12 @@ TextureImporter:
       name: Barao_Falar_01
       rect:
         serializedVersion: 2
-        x: 402
-        y: 1225
-        width: 390
-        height: 403
+        x: 366
+        y: 859
+        width: 364
+        height: 421
       alignment: 9
-      pivot: {x: 0.51026, y: 0.02450}
+      pivot: {x: 0.39066, y: 0.02328}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -195,12 +195,12 @@ TextureImporter:
       name: Barao_Falar_02
       rect:
         serializedVersion: 2
-        x: 796
-        y: 1224
-        width: 392
-        height: 404
+        x: 734
+        y: 858
+        width: 369
+        height: 422
       alignment: 9
-      pivot: {x: 0.50765, y: 0.02444}
+      pivot: {x: 0.38537, y: 0.02322}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -217,12 +217,12 @@ TextureImporter:
       name: Barao_Falar_03
       rect:
         serializedVersion: 2
-        x: 4
-        y: 817
-        width: 397
-        height: 403
+        x: 1107
+        y: 858
+        width: 371
+        height: 422
       alignment: 9
-      pivot: {x: 0.51134, y: 0.02450}
+      pivot: {x: 0.38329, y: 0.02322}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -239,12 +239,12 @@ TextureImporter:
       name: Barao_Falar_04
       rect:
         serializedVersion: 2
-        x: 405
-        y: 818
-        width: 398
-        height: 402
+        x: 4
+        y: 435
+        width: 370
+        height: 419
       alignment: 9
-      pivot: {x: 0.51508, y: 0.02456}
+      pivot: {x: 0.38432, y: 0.02339}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -261,12 +261,12 @@ TextureImporter:
       name: Barao_Falar_05
       rect:
         serializedVersion: 2
-        x: 807
-        y: 818
-        width: 396
-        height: 402
+        x: 378
+        y: 435
+        width: 365
+        height: 419
       alignment: 9
-      pivot: {x: 0.51768, y: 0.02456}
+      pivot: {x: 0.38959, y: 0.02339}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -283,12 +283,12 @@ TextureImporter:
       name: Barao_Falar_06
       rect:
         serializedVersion: 2
-        x: 4
-        y: 411
-        width: 394
-        height: 402
+        x: 747
+        y: 435
+        width: 359
+        height: 419
       alignment: 9
-      pivot: {x: 0.52284, y: 0.02456}
+      pivot: {x: 0.39610, y: 0.02339}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -305,12 +305,12 @@ TextureImporter:
       name: Barao_Falar_07
       rect:
         serializedVersion: 2
-        x: 402
-        y: 410
-        width: 397
-        height: 403
+        x: 1110
+        y: 432
+        width: 354
+        height: 422
       alignment: 9
-      pivot: {x: 0.53149, y: 0.02450}
+      pivot: {x: 0.40169, y: 0.02322}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -327,12 +327,12 @@ TextureImporter:
       name: Barao_Falar_08
       rect:
         serializedVersion: 2
-        x: 803
-        y: 411
-        width: 402
-        height: 402
+        x: 4
+        y: 5
+        width: 349
+        height: 423
       alignment: 9
-      pivot: {x: 0.54229, y: 0.02456}
+      pivot: {x: 0.40745, y: 0.02317}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -349,12 +349,12 @@ TextureImporter:
       name: Barao_Falar_09
       rect:
         serializedVersion: 2
-        x: 4
+        x: 357
         y: 6
-        width: 405
-        height: 400
+        width: 349
+        height: 422
       alignment: 9
-      pivot: {x: 0.54815, y: 0.02469}
+      pivot: {x: 0.40745, y: 0.02322}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -371,12 +371,12 @@ TextureImporter:
       name: Barao_Falar_10
       rect:
         serializedVersion: 2
-        x: 413
+        x: 710
         y: 8
-        width: 405
-        height: 398
+        width: 350
+        height: 420
       alignment: 9
-      pivot: {x: 0.54568, y: 0.02481}
+      pivot: {x: 0.40629, y: 0.02333}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -393,12 +393,12 @@ TextureImporter:
       name: Barao_Falar_11
       rect:
         serializedVersion: 2
-        x: 822
-        y: 8
-        width: 402
-        height: 398
+        x: 1064
+        y: 10
+        width: 354
+        height: 418
       alignment: 9
-      pivot: {x: 0.53731, y: 0.02481}
+      pivot: {x: 0.40169, y: 0.02344}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []

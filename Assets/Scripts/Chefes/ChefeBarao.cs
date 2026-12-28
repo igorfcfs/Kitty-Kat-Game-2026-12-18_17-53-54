@@ -433,11 +433,11 @@ public class ChefeBarao : Chefe
     {
         // ele fica do outro lado do meio, na distância em que a gravata esticada alcança o grampeador
         bool esquerda = Kat.Pos.x < Centro;
-        yield return IrPara(esquerda ? Centro + 1.5f : Centro - 1.5f);
+        yield return IrPara(esquerda ? Centro + 1.05f : Centro - 1.05f);
         if (Kat.Pos.x < Centro != esquerda)
         {
             esquerda = !esquerda;
-            yield return IrPara(esquerda ? Centro + 1.5f : Centro - 1.5f);
+            yield return IrPara(esquerda ? Centro + 1.05f : Centro - 1.05f);
         }
         Virar(esquerda ? -1f : 1f, false);
         Tocar(Chamar);
@@ -456,6 +456,7 @@ public class ChefeBarao : Chefe
         var s = go.AddComponent<SpriteRenderer>();
         s.sprite = Arte.S("grampeador");
         s.sortingOrder = 14;
+        s.flipX = !esquerda; // o lado que abre fica sempre virado para o Barão
         float esc = metade.width / s.sprite.bounds.size.x;
         go.transform.localScale = new Vector3(esc, esc, 1f);
         var alto = new Vector3(metade.center.x, chaoY + 7f, 0f);

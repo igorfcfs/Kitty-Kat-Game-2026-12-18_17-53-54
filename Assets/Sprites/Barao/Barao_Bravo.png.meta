@@ -152,11 +152,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 4
-        y: 914
-        width: 366
-        height: 438
+        y: 828
+        width: 393
+        height: 408
       alignment: 9
-      pivot: {x: 0.48087, y: 0.02255}
+      pivot: {x: 0.47888, y: 0.02402}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -173,12 +173,12 @@ TextureImporter:
       name: Barao_Bravo_01
       rect:
         serializedVersion: 2
-        x: 374
-        y: 906
-        width: 359
-        height: 446
+        x: 401
+        y: 828
+        width: 415
+        height: 408
       alignment: 9
-      pivot: {x: 0.45404, y: 0.02214}
+      pivot: {x: 0.44145, y: 0.02402}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -195,12 +195,12 @@ TextureImporter:
       name: Barao_Bravo_02
       rect:
         serializedVersion: 2
-        x: 737
-        y: 909
-        width: 359
-        height: 443
+        x: 820
+        y: 828
+        width: 402
+        height: 408
       alignment: 9
-      pivot: {x: 0.45961, y: 0.02229}
+      pivot: {x: 0.48806, y: 0.02402}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -217,12 +217,12 @@ TextureImporter:
       name: Barao_Bravo_03
       rect:
         serializedVersion: 2
-        x: 1100
-        y: 914
-        width: 366
-        height: 438
+        x: 1226
+        y: 828
+        width: 419
+        height: 408
       alignment: 9
-      pivot: {x: 0.47814, y: 0.02255}
+      pivot: {x: 0.43723, y: 0.02402}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -240,11 +240,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 4
-        y: 456
-        width: 374
-        height: 446
+        y: 416
+        width: 394
+        height: 408
       alignment: 9
-      pivot: {x: 0.50802, y: 0.02214}
+      pivot: {x: 0.47766, y: 0.02402}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -261,12 +261,12 @@ TextureImporter:
       name: Barao_Bravo_05
       rect:
         serializedVersion: 2
-        x: 382
-        y: 459
-        width: 372
-        height: 443
+        x: 402
+        y: 416
+        width: 415
+        height: 408
       alignment: 9
-      pivot: {x: 0.50538, y: 0.02229}
+      pivot: {x: 0.44145, y: 0.02402}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -283,12 +283,12 @@ TextureImporter:
       name: Barao_Bravo_06
       rect:
         serializedVersion: 2
-        x: 758
-        y: 464
-        width: 366
-        height: 438
+        x: 821
+        y: 416
+        width: 401
+        height: 408
       alignment: 9
-      pivot: {x: 0.48087, y: 0.02255}
+      pivot: {x: 0.48928, y: 0.02402}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -305,12 +305,12 @@ TextureImporter:
       name: Barao_Bravo_07
       rect:
         serializedVersion: 2
-        x: 1128
-        y: 456
-        width: 360
-        height: 446
+        x: 1226
+        y: 416
+        width: 413
+        height: 408
       alignment: 9
-      pivot: {x: 0.45833, y: 0.02214}
+      pivot: {x: 0.44358, y: 0.02402}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -328,11 +328,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 4
-        y: 9
-        width: 360
-        height: 443
+        y: 4
+        width: 394
+        height: 408
       alignment: 9
-      pivot: {x: 0.45278, y: 0.02229}
+      pivot: {x: 0.47766, y: 0.02402}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -349,12 +349,12 @@ TextureImporter:
       name: Barao_Bravo_09
       rect:
         serializedVersion: 2
-        x: 368
-        y: 14
-        width: 366
-        height: 438
+        x: 402
+        y: 4
+        width: 412
+        height: 408
       alignment: 9
-      pivot: {x: 0.48634, y: 0.02255}
+      pivot: {x: 0.44466, y: 0.02402}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -371,12 +371,12 @@ TextureImporter:
       name: Barao_Bravo_10
       rect:
         serializedVersion: 2
-        x: 738
-        y: 6
-        width: 372
-        height: 446
+        x: 818
+        y: 4
+        width: 402
+        height: 408
       alignment: 9
-      pivot: {x: 0.50269, y: 0.02214}
+      pivot: {x: 0.48806, y: 0.02402}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -393,12 +393,12 @@ TextureImporter:
       name: Barao_Bravo_11
       rect:
         serializedVersion: 2
-        x: 1114
-        y: 9
-        width: 373
-        height: 443
+        x: 1224
+        y: 4
+        width: 413
+        height: 408
       alignment: 9
-      pivot: {x: 0.50938, y: 0.02229}
+      pivot: {x: 0.44358, y: 0.02402}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []

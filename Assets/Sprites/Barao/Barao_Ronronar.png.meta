@@ -164,11 +164,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 4
-        y: 1442
-        width: 389
+        y: 1398
+        width: 352
         height: 446
       alignment: 9
-      pivot: {x: 0.52699, y: 0.02214}
+      pivot: {x: 0.38977, y: 0.02197}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -185,12 +185,12 @@ TextureImporter:
       name: Barao_Ronronar_01
       rect:
         serializedVersion: 2
-        x: 397
-        y: 1438
-        width: 390
-        height: 450
+        x: 360
+        y: 1392
+        width: 356
+        height: 452
       alignment: 9
-      pivot: {x: 0.52308, y: 0.02194}
+      pivot: {x: 0.37697, y: 0.02168}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -207,12 +207,12 @@ TextureImporter:
       name: Barao_Ronronar_02
       rect:
         serializedVersion: 2
-        x: 791
-        y: 1432
-        width: 394
-        height: 456
+        x: 720
+        y: 1389
+        width: 363
+        height: 455
       alignment: 9
-      pivot: {x: 0.51777, y: 0.02166}
+      pivot: {x: 0.36143, y: 0.02154}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -229,12 +229,12 @@ TextureImporter:
       name: Barao_Ronronar_03
       rect:
         serializedVersion: 2
-        x: 1189
-        y: 1427
-        width: 397
-        height: 461
+        x: 1087
+        y: 1388
+        width: 369
+        height: 456
       alignment: 9
-      pivot: {x: 0.51385, y: 0.02142}
+      pivot: {x: 0.35014, y: 0.02149}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -252,11 +252,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 4
-        y: 957
-        width: 401
-        height: 466
+        y: 928
+        width: 381
+        height: 456
       alignment: 9
-      pivot: {x: 0.51122, y: 0.02119}
+      pivot: {x: 0.33648, y: 0.02149}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -273,12 +273,12 @@ TextureImporter:
       name: Barao_Ronronar_05
       rect:
         serializedVersion: 2
-        x: 409
-        y: 953
-        width: 404
-        height: 470
+        x: 389
+        y: 951
+        width: 391
+        height: 433
       alignment: 9
-      pivot: {x: 0.51238, y: 0.02101}
+      pivot: {x: 0.33043, y: 0.02263}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -295,12 +295,12 @@ TextureImporter:
       name: Barao_Ronronar_06
       rect:
         serializedVersion: 2
-        x: 817
-        y: 971
-        width: 405
-        height: 452
+        x: 784
+        y: 944
+        width: 387
+        height: 440
       alignment: 9
-      pivot: {x: 0.51111, y: 0.02185}
+      pivot: {x: 0.33902, y: 0.02227}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -317,12 +317,12 @@ TextureImporter:
       name: Barao_Ronronar_07
       rect:
         serializedVersion: 2
-        x: 1226
-        y: 966
-        width: 403
-        height: 457
+        x: 1175
+        y: 936
+        width: 369
+        height: 448
       alignment: 9
-      pivot: {x: 0.51365, y: 0.02161}
+      pivot: {x: 0.36369, y: 0.02187}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -340,11 +340,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 4
-        y: 487
-        width: 398
-        height: 462
+        y: 468
+        width: 353
+        height: 456
       alignment: 9
-      pivot: {x: 0.51508, y: 0.02137}
+      pivot: {x: 0.38867, y: 0.02149}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -361,12 +361,12 @@ TextureImporter:
       name: Barao_Ronronar_09
       rect:
         serializedVersion: 2
-        x: 406
-        y: 482
-        width: 392
-        height: 467
+        x: 361
+        y: 461
+        width: 348
+        height: 463
       alignment: 9
-      pivot: {x: 0.52041, y: 0.02115}
+      pivot: {x: 0.40287, y: 0.02117}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -383,12 +383,12 @@ TextureImporter:
       name: Barao_Ronronar_10
       rect:
         serializedVersion: 2
-        x: 802
-        y: 477
-        width: 387
-        height: 472
+        x: 713
+        y: 492
+        width: 348
+        height: 432
       alignment: 9
-      pivot: {x: 0.52455, y: 0.02092}
+      pivot: {x: 0.42299, y: 0.02269}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -405,12 +405,12 @@ TextureImporter:
       name: Barao_Ronronar_11
       rect:
         serializedVersion: 2
-        x: 1193
-        y: 501
-        width: 384
-        height: 448
+        x: 1065
+        y: 491
+        width: 352
+        height: 433
       alignment: 9
-      pivot: {x: 0.52865, y: 0.02204}
+      pivot: {x: 0.44091, y: 0.02263}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -428,11 +428,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 4
-        y: 20
-        width: 384
-        height: 453
+        y: 23
+        width: 354
+        height: 434
       alignment: 9
-      pivot: {x: 0.53125, y: 0.02180}
+      pivot: {x: 0.44407, y: 0.02258}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -449,12 +449,12 @@ TextureImporter:
       name: Barao_Ronronar_13
       rect:
         serializedVersion: 2
-        x: 392
-        y: 15
-        width: 385
-        height: 458
+        x: 362
+        y: 20
+        width: 352
+        height: 437
       alignment: 9
-      pivot: {x: 0.53506, y: 0.02156}
+      pivot: {x: 0.43807, y: 0.02243}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -471,12 +471,12 @@ TextureImporter:
       name: Barao_Ronronar_14
       rect:
         serializedVersion: 2
-        x: 781
-        y: 9
-        width: 386
-        height: 464
+        x: 718
+        y: 13
+        width: 345
+        height: 444
       alignment: 9
-      pivot: {x: 0.53368, y: 0.02128}
+      pivot: {x: 0.41507, y: 0.02207}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -493,12 +493,12 @@ TextureImporter:
       name: Barao_Ronronar_15
       rect:
         serializedVersion: 2
-        x: 1171
-        y: 5
-        width: 388
-        height: 468
+        x: 1067
+        y: 6
+        width: 346
+        height: 451
       alignment: 9
-      pivot: {x: 0.53093, y: 0.02110}
+      pivot: {x: 0.40520, y: 0.02173}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []

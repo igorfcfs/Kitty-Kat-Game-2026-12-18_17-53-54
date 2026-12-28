@@ -158,11 +158,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 4
-        y: 1627
-        width: 339
-        height: 401
+        y: 850
+        width: 359
+        height: 418
       alignment: 9
-      pivot: {x: 0.44543, y: 0.02463}
+      pivot: {x: 0.39610, y: 0.02344}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -179,12 +179,12 @@ TextureImporter:
       name: Barao_Chamar_01
       rect:
         serializedVersion: 2
-        x: 347
-        y: 1631
-        width: 362
-        height: 397
+        x: 367
+        y: 855
+        width: 360
+        height: 413
       alignment: 9
-      pivot: {x: 0.46961, y: 0.02487}
+      pivot: {x: 0.39778, y: 0.02373}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -201,12 +201,12 @@ TextureImporter:
       name: Barao_Chamar_02
       rect:
         serializedVersion: 2
-        x: 713
-        y: 1640
-        width: 415
-        height: 388
+        x: 731
+        y: 863
+        width: 364
+        height: 405
       alignment: 9
-      pivot: {x: 0.52530, y: 0.02545}
+      pivot: {x: 0.40440, y: 0.02420}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -223,12 +223,12 @@ TextureImporter:
       name: Barao_Chamar_03
       rect:
         serializedVersion: 2
-        x: 4
-        y: 1240
-        width: 415
-        height: 383
+        x: 1099
+        y: 854
+        width: 369
+        height: 414
       alignment: 9
-      pivot: {x: 0.52289, y: 0.02578}
+      pivot: {x: 0.39621, y: 0.02367}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -245,12 +245,12 @@ TextureImporter:
       name: Barao_Chamar_04
       rect:
         serializedVersion: 2
-        x: 423
-        y: 1242
-        width: 416
-        height: 381
+        x: 1472
+        y: 851
+        width: 384
+        height: 417
       alignment: 9
-      pivot: {x: 0.51923, y: 0.02329}
+      pivot: {x: 0.38333, y: 0.02350}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -268,11 +268,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 4
-        y: 857
-        width: 415
-        height: 379
+        y: 430
+        width: 389
+        height: 416
       alignment: 9
-      pivot: {x: 0.51566, y: 0.02342}
+      pivot: {x: 0.38098, y: 0.02356}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -289,12 +289,12 @@ TextureImporter:
       name: Barao_Chamar_06
       rect:
         serializedVersion: 2
-        x: 423
-        y: 833
+        x: 397
+        y: 430
         width: 389
-        height: 403
+        height: 416
       alignment: 9
-      pivot: {x: 0.52956, y: 0.02450}
+      pivot: {x: 0.38098, y: 0.02356}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -311,12 +311,12 @@ TextureImporter:
       name: Barao_Chamar_07
       rect:
         serializedVersion: 2
-        x: 816
-        y: 825
-        width: 353
-        height: 411
+        x: 790
+        y: 430
+        width: 389
+        height: 416
       alignment: 9
-      pivot: {x: 0.50992, y: 0.02403}
+      pivot: {x: 0.38098, y: 0.02356}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -333,12 +333,12 @@ TextureImporter:
       name: Barao_Chamar_08
       rect:
         serializedVersion: 2
-        x: 4
-        y: 412
-        width: 355
-        height: 409
+        x: 1183
+        y: 430
+        width: 389
+        height: 416
       alignment: 9
-      pivot: {x: 0.50704, y: 0.02414}
+      pivot: {x: 0.38098, y: 0.02356}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -355,12 +355,12 @@ TextureImporter:
       name: Barao_Chamar_09
       rect:
         serializedVersion: 2
-        x: 363
-        y: 415
-        width: 357
-        height: 406
+        x: 4
+        y: 10
+        width: 389
+        height: 416
       alignment: 9
-      pivot: {x: 0.50140, y: 0.02432}
+      pivot: {x: 0.38098, y: 0.02356}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -377,12 +377,12 @@ TextureImporter:
       name: Barao_Chamar_10
       rect:
         serializedVersion: 2
-        x: 724
-        y: 417
-        width: 360
-        height: 404
+        x: 397
+        y: 9
+        width: 388
+        height: 417
       alignment: 9
-      pivot: {x: 0.49722, y: 0.02444}
+      pivot: {x: 0.38196, y: 0.02350}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -399,12 +399,12 @@ TextureImporter:
       name: Barao_Chamar_11
       rect:
         serializedVersion: 2
-        x: 4
-        y: 4
-        width: 356
-        height: 404
+        x: 789
+        y: 7
+        width: 376
+        height: 419
       alignment: 9
-      pivot: {x: 0.48876, y: 0.02444}
+      pivot: {x: 0.38617, y: 0.02339}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -421,12 +421,12 @@ TextureImporter:
       name: Barao_Chamar_12
       rect:
         serializedVersion: 2
-        x: 364
-        y: 5
-        width: 345
-        height: 403
+        x: 1169
+        y: 7
+        width: 366
+        height: 419
       alignment: 9
-      pivot: {x: 0.46087, y: 0.02450}
+      pivot: {x: 0.39399, y: 0.02339}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -443,12 +443,12 @@ TextureImporter:
       name: Barao_Chamar_13
       rect:
         serializedVersion: 2
-        x: 713
+        x: 1539
         y: 7
-        width: 339
-        height: 401
+        width: 360
+        height: 419
       alignment: 9
-      pivot: {x: 0.44543, y: 0.02463}
+      pivot: {x: 0.39500, y: 0.02339}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []

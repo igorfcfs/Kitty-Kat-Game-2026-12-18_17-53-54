@@ -140,11 +140,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 4
-        y: 405
-        width: 336
-        height: 395
+        y: 444
+        width: 432
+        height: 432
       alignment: 9
-      pivot: {x: 0.49554, y: 0.01671}
+      pivot: {x: 0.40093, y: 0.00417}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -161,12 +161,12 @@ TextureImporter:
       name: Barao_CadeiraGira_01
       rect:
         serializedVersion: 2
-        x: 344
-        y: 405
-        width: 362
-        height: 395
+        x: 440
+        y: 443
+        width: 436
+        height: 433
       alignment: 9
-      pivot: {x: 0.48481, y: 0.02177}
+      pivot: {x: 0.36284, y: 0.00647}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -183,12 +183,12 @@ TextureImporter:
       name: Barao_CadeiraGira_02
       rect:
         serializedVersion: 2
-        x: 710
-        y: 412
-        width: 225
-        height: 388
+        x: 880
+        y: 444
+        width: 329
+        height: 432
       alignment: 9
-      pivot: {x: 0.54444, y: 0.02216}
+      pivot: {x: 0.42006, y: 0.00417}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -205,12 +205,12 @@ TextureImporter:
       name: Barao_CadeiraGira_03
       rect:
         serializedVersion: 2
-        x: 939
-        y: 422
-        width: 351
-        height: 378
+        x: 1213
+        y: 444
+        width: 317
+        height: 432
       alignment: 9
-      pivot: {x: 0.50000, y: 0.02011}
+      pivot: {x: 0.39811, y: 0.00417}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -228,11 +228,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 4
-        y: 26
-        width: 336
-        height: 375
+        y: 7
+        width: 432
+        height: 432
       alignment: 9
-      pivot: {x: 0.49554, y: 0.02560}
+      pivot: {x: 0.59769, y: 0.00417}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -249,12 +249,12 @@ TextureImporter:
       name: Barao_CadeiraGira_05
       rect:
         serializedVersion: 2
-        x: 344
-        y: 23
-        width: 351
-        height: 378
+        x: 440
+        y: 7
+        width: 436
+        height: 432
       alignment: 9
-      pivot: {x: 0.50000, y: 0.02011}
+      pivot: {x: 0.63807, y: 0.00417}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -271,12 +271,12 @@ TextureImporter:
       name: Barao_CadeiraGira_06
       rect:
         serializedVersion: 2
-        x: 699
-        y: 13
-        width: 225
-        height: 388
+        x: 880
+        y: 6
+        width: 330
+        height: 433
       alignment: 9
-      pivot: {x: 0.45556, y: 0.02216}
+      pivot: {x: 0.57939, y: 0.00647}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -293,12 +293,12 @@ TextureImporter:
       name: Barao_CadeiraGira_07
       rect:
         serializedVersion: 2
-        x: 928
-        y: 6
-        width: 351
-        height: 395
+        x: 1214
+        y: 7
+        width: 317
+        height: 432
       alignment: 9
-      pivot: {x: 0.50000, y: 0.02177}
+      pivot: {x: 0.60315, y: 0.00417}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []

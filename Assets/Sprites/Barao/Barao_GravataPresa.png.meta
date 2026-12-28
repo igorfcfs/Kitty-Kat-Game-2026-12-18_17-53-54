@@ -152,11 +152,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 4
-        y: 1217
-        width: 499
-        height: 391
+        y: 1288
+        width: 512
+        height: 424
       alignment: 9
-      pivot: {x: 0.61723, y: 0.02526}
+      pivot: {x: 0.55313, y: 0.05377}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -173,12 +173,12 @@ TextureImporter:
       name: Barao_GravataPresa_01
       rect:
         serializedVersion: 2
-        x: 507
-        y: 1212
-        width: 506
-        height: 396
+        x: 520
+        y: 1288
+        width: 515
+        height: 424
       alignment: 9
-      pivot: {x: 0.60870, y: 0.02999}
+      pivot: {x: 0.54214, y: 0.06085}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -195,12 +195,12 @@ TextureImporter:
       name: Barao_GravataPresa_02
       rect:
         serializedVersion: 2
-        x: 1017
-        y: 1205
-        width: 515
-        height: 403
+        x: 1039
+        y: 1291
+        width: 516
+        height: 421
       alignment: 9
-      pivot: {x: 0.59806, y: 0.04187}
+      pivot: {x: 0.53527, y: 0.06366}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -218,11 +218,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 4
-        y: 797
-        width: 518
-        height: 404
+        y: 866
+        width: 515
+        height: 418
       alignment: 9
-      pivot: {x: 0.59459, y: 0.04177}
+      pivot: {x: 0.53631, y: 0.06651}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -239,12 +239,12 @@ TextureImporter:
       name: Barao_GravataPresa_04
       rect:
         serializedVersion: 2
-        x: 526
-        y: 802
-        width: 517
-        height: 399
+        x: 523
+        y: 867
+        width: 511
+        height: 417
       alignment: 9
-      pivot: {x: 0.59574, y: 0.03227}
+      pivot: {x: 0.54051, y: 0.06667}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -261,12 +261,12 @@ TextureImporter:
       name: Barao_GravataPresa_05
       rect:
         serializedVersion: 2
-        x: 1047
-        y: 807
-        width: 511
-        height: 394
+        x: 1038
+        y: 865
+        width: 508
+        height: 419
       alignment: 9
-      pivot: {x: 0.60274, y: 0.02506}
+      pivot: {x: 0.54961, y: 0.06158}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -284,11 +284,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 4
-        y: 401
-        width: 501
-        height: 392
+        y: 437
+        width: 503
+        height: 424
       alignment: 9
-      pivot: {x: 0.61477, y: 0.02519}
+      pivot: {x: 0.56302, y: 0.05377}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -305,12 +305,12 @@ TextureImporter:
       name: Barao_GravataPresa_07
       rect:
         serializedVersion: 2
-        x: 509
-        y: 403
-        width: 504
-        height: 390
+        x: 511
+        y: 434
+        width: 501
+        height: 427
       alignment: 9
-      pivot: {x: 0.61111, y: 0.03045}
+      pivot: {x: 0.57126, y: 0.04637}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -327,12 +327,12 @@ TextureImporter:
       name: Barao_GravataPresa_08
       rect:
         serializedVersion: 2
-        x: 1017
-        y: 400
-        width: 505
-        height: 393
+        x: 1016
+        y: 435
+        width: 501
+        height: 426
       alignment: 9
-      pivot: {x: 0.60990, y: 0.04294}
+      pivot: {x: 0.57725, y: 0.04178}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -350,11 +350,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 4
-        y: 5
-        width: 499
-        height: 391
+        y: 7
+        width: 502
+        height: 423
       alignment: 9
-      pivot: {x: 0.61723, y: 0.04316}
+      pivot: {x: 0.57809, y: 0.03972}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -371,12 +371,12 @@ TextureImporter:
       name: Barao_GravataPresa_10
       rect:
         serializedVersion: 2
-        x: 507
-        y: 8
-        width: 490
-        height: 388
+        x: 510
+        y: 10
+        width: 505
+        height: 420
       alignment: 9
-      pivot: {x: 0.62857, y: 0.03318}
+      pivot: {x: 0.57267, y: 0.04238}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -393,12 +393,12 @@ TextureImporter:
       name: Barao_GravataPresa_11
       rect:
         serializedVersion: 2
-        x: 1001
-        y: 8
-        width: 490
-        height: 388
+        x: 1019
+        y: 9
+        width: 507
+        height: 421
       alignment: 9
-      pivot: {x: 0.62857, y: 0.02545}
+      pivot: {x: 0.56450, y: 0.04941}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []

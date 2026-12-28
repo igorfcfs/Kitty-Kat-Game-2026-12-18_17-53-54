@@ -146,11 +146,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 4
-        y: 439
-        width: 339
-        height: 401
+        y: 477
+        width: 410
+        height: 387
       alignment: 9
-      pivot: {x: 0.44543, y: 0.02463}
+      pivot: {x: 0.44195, y: 0.06408}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -167,12 +167,12 @@ TextureImporter:
       name: Barao_Dano_01
       rect:
         serializedVersion: 2
-        x: 347
-        y: 514
-        width: 395
-        height: 326
+        x: 418
+        y: 445
+        width: 396
+        height: 419
       alignment: 9
-      pivot: {x: 0.44557, y: 0.02416}
+      pivot: {x: 0.41970, y: 0.05680}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -189,12 +189,12 @@ TextureImporter:
       name: Barao_Dano_02
       rect:
         serializedVersion: 2
-        x: 746
-        y: 471
+        x: 818
+        y: 429
         width: 387
-        height: 369
+        height: 435
       alignment: 9
-      pivot: {x: 0.48579, y: 0.02405}
+      pivot: {x: 0.37261, y: 0.05241}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -211,12 +211,12 @@ TextureImporter:
       name: Barao_Dano_03
       rect:
         serializedVersion: 2
-        x: 1137
-        y: 411
-        width: 382
-        height: 429
+        x: 1209
+        y: 425
+        width: 379
+        height: 439
       alignment: 9
-      pivot: {x: 0.50524, y: 0.02302}
+      pivot: {x: 0.38047, y: 0.04738}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -233,12 +233,12 @@ TextureImporter:
       name: Barao_Dano_04
       rect:
         serializedVersion: 2
-        x: 1523
-        y: 423
-        width: 385
-        height: 417
+        x: 1592
+        y: 435
+        width: 394
+        height: 429
       alignment: 9
-      pivot: {x: 0.50390, y: 0.02368}
+      pivot: {x: 0.36599, y: 0.04382}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -256,11 +256,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 4
-        y: 18
-        width: 376
-        height: 389
+        y: 7
+        width: 383
+        height: 414
       alignment: 9
-      pivot: {x: 0.49734, y: 0.02539}
+      pivot: {x: 0.38172, y: 0.03575}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -277,12 +277,12 @@ TextureImporter:
       name: Barao_Dano_06
       rect:
         serializedVersion: 2
-        x: 384
-        y: 21
-        width: 372
-        height: 386
+        x: 391
+        y: 6
+        width: 379
+        height: 415
       alignment: 9
-      pivot: {x: 0.49462, y: 0.02558}
+      pivot: {x: 0.38311, y: 0.02361}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -299,12 +299,12 @@ TextureImporter:
       name: Barao_Dano_07
       rect:
         serializedVersion: 2
-        x: 760
+        x: 774
         y: 15
-        width: 357
-        height: 392
+        width: 376
+        height: 406
       alignment: 9
-      pivot: {x: 0.47339, y: 0.02519}
+      pivot: {x: 0.37819, y: 0.02414}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -321,12 +321,12 @@ TextureImporter:
       name: Barao_Dano_08
       rect:
         serializedVersion: 2
-        x: 1121
-        y: 9
-        width: 344
-        height: 398
+        x: 1154
+        y: 10
+        width: 369
+        height: 411
       alignment: 9
-      pivot: {x: 0.45349, y: 0.02481}
+      pivot: {x: 0.38266, y: 0.02384}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -343,12 +343,12 @@ TextureImporter:
       name: Barao_Dano_09
       rect:
         serializedVersion: 2
-        x: 1469
-        y: 6
-        width: 339
-        height: 401
+        x: 1527
+        y: 4
+        width: 360
+        height: 417
       alignment: 9
-      pivot: {x: 0.44543, y: 0.02463}
+      pivot: {x: 0.39222, y: 0.02350}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []

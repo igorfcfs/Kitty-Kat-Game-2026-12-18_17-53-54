@@ -140,11 +140,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 4
-        y: 525
-        width: 428
-        height: 355
+        y: 518
+        width: 359
+        height: 394
       alignment: 9
-      pivot: {x: 0.53738, y: 0.02500}
+      pivot: {x: 0.42674, y: 0.04518}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -161,12 +161,12 @@ TextureImporter:
       name: Barao_Pular_01
       rect:
         serializedVersion: 2
-        x: 436
-        y: 558
-        width: 418
-        height: 322
+        x: 367
+        y: 518
+        width: 360
+        height: 394
       alignment: 9
-      pivot: {x: 0.50478, y: 0.02446}
+      pivot: {x: 0.42556, y: 0.06294}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -183,12 +183,12 @@ TextureImporter:
       name: Barao_Pular_02
       rect:
         serializedVersion: 2
-        x: 858
-        y: 436
-        width: 363
-        height: 444
+        x: 731
+        y: 444
+        width: 362
+        height: 468
       alignment: 9
-      pivot: {x: 0.47934, y: 0.06053}
+      pivot: {x: 0.41215, y: 0.08077}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -205,12 +205,12 @@ TextureImporter:
       name: Barao_Pular_03
       rect:
         serializedVersion: 2
-        x: 1225
-        y: 465
-        width: 367
-        height: 415
+        x: 1097
+        y: 475
+        width: 362
+        height: 437
       alignment: 9
-      pivot: {x: 0.47411, y: 0.02861}
+      pivot: {x: 0.41215, y: 0.01556}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -228,11 +228,11 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 4
-        y: 35
-        width: 345
-        height: 397
+        y: 6
+        width: 361
+        height: 434
       alignment: 9
-      pivot: {x: 0.48696, y: 0.00724}
+      pivot: {x: 0.40776, y: 0.03410}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -249,12 +249,12 @@ TextureImporter:
       name: Barao_Pular_05
       rect:
         serializedVersion: 2
-        x: 353
-        y: 5
-        width: 325
-        height: 427
+        x: 369
+        y: 27
+        width: 415
+        height: 413
       alignment: 9
-      pivot: {x: 0.48615, y: 0.03015}
+      pivot: {x: 0.48241, y: 0.01889}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -271,12 +271,12 @@ TextureImporter:
       name: Barao_Pular_06
       rect:
         serializedVersion: 2
-        x: 682
-        y: 121
-        width: 460
-        height: 311
+        x: 788
+        y: 66
+        width: 377
+        height: 374
       alignment: 9
-      pivot: {x: 0.51739, y: 0.02532}
+      pivot: {x: 0.42759, y: 0.07166}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -293,12 +293,12 @@ TextureImporter:
       name: Barao_Pular_07
       rect:
         serializedVersion: 2
-        x: 1146
-        y: 63
-        width: 421
-        height: 369
+        x: 1169
+        y: 36
+        width: 349
+        height: 404
       alignment: 9
-      pivot: {x: 0.52257, y: 0.02405}
+      pivot: {x: 0.40745, y: 0.03168}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
