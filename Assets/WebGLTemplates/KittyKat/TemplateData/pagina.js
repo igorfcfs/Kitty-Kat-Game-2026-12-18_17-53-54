@@ -49,6 +49,14 @@
   function botaoTelaCheia() { $("tela-cheia").hidden = !(jogo && podeTelaCheia && !emTelaCheia()); }
   document.addEventListener("fullscreenchange", botaoTelaCheia);
   document.addEventListener("webkitfullscreenchange", botaoTelaCheia);
+  // no computador o botão só aparece quando o mouse se mexe
+  var sumir;
+  function mostrarBotao() {
+    $("tela-cheia").classList.remove("parado");
+    clearTimeout(sumir);
+    if (!celular) sumir = setTimeout(function () { $("tela-cheia").classList.add("parado"); }, 2500);
+  }
+  window.addEventListener("mousemove", mostrarBotao, true);
   $("tela-cheia").addEventListener("click", function () { telaCheia(); $("unity-canvas").focus(); });
 
   function erro(msg) {
@@ -101,6 +109,7 @@
         streamingAssetsUrl: "StreamingAssets",
         companyName: PRODUTO.companyName, productName: PRODUTO.productName, productVersion: PRODUTO.productVersion,
         matchWebGLToCanvasSize: true,
+        autoSyncPersistentDataPath: true, // progresso salvo no navegador
         devicePixelRatio: densidade,
         showBanner: function (msg, tipo) { if (tipo === "error") erro("O jogo parou: " + msg); else console.warn(msg); }
       }, function (p) {
@@ -113,6 +122,7 @@
         $("entrada").classList.add("saindo");
         setTimeout(function () { $("entrada").hidden = true; }, 400);
         botaoTelaCheia();
+        mostrarBotao();
         tela.focus();
       }).catch(function (e) { erro("O jogo não abriu: " + e); });
     };

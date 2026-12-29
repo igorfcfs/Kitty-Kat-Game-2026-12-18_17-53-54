@@ -40,5 +40,7 @@ h1 { margin: 0 0 clamp(10px, 3vh, 22px); font-size: clamp(42px, min(8vw, 17vh), 
 }
 @media (prefers-reduced-motion: reduce) { #aparelho { animation: none; transform: rotate(-90deg); } #entrada, #barra { transition: none; } }
 
-#tela-cheia { position: absolute; right: 14px; bottom: 14px; z-index: 1; padding: 6px 14px; border: 0; border-radius: 12px; font: inherit; font-size: 15px; color: #fff; background: rgba(43, 21, 82, .72); cursor: pointer; }
+/* no meio da borda direita: os botões de toque, a pausa, as falas e as dicas ficam em cima e embaixo */
+#tela-cheia { position: absolute; right: env(safe-area-inset-right); top: 45%; z-index: 1; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 14px 0 0 14px; color: #fff; background: rgba(43, 21, 82, .72); cursor: pointer; transition: opacity .3s; }
 #tela-cheia:hover { background: #4b2a86; }
+#tela-cheia.parado:not(:focus-visible) { opacity: 0; pointer-events: none; }

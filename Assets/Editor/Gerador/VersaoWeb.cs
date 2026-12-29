@@ -69,9 +69,11 @@ public static class VersaoWeb
                 if (!(AssetImporter.GetAtPath(caminho) is TextureImporter imp)) continue;
                 imp.GetSourceTextureWidthAndHeight(out int w, out int h);
                 bool alfa = imp.DoesSourceTextureHaveAlpha();
-                bool fundo = caminho.Contains("/Camadas/") || Path.GetFileName(caminho).StartsWith("fundo_");
+                // a Kat (raiz de Sprites), os botões e a interface ficam mais nítidos; o resto baixa mais rápido
+                string nome = Path.GetFileName(caminho), dir = Path.GetDirectoryName(caminho).Replace('\\', '/');
+                bool nitido = dir == "Assets/Sprites" || dir.EndsWith("/Toque") || nome.StartsWith("ui_") || nome.StartsWith("retrato");
                 TextureImporterFormat formato;
-                if (celular) formato = fundo ? TextureImporterFormat.ASTC_8x8 : TextureImporterFormat.ASTC_6x6;
+                if (celular) formato = nitido ? TextureImporterFormat.ASTC_6x6 : TextureImporterFormat.ASTC_8x8;
                 else if (w % 4 == 0 && h % 4 == 0) formato = alfa ? TextureImporterFormat.DXT5Crunched : TextureImporterFormat.DXT1Crunched;
                 else { formato = alfa ? TextureImporterFormat.RGBA32 : TextureImporterFormat.RGB24; semCompressao++; } // DXT só aceita lados múltiplos de 4
 

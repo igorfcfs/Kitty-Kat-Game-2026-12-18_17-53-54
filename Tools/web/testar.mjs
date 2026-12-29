@@ -47,6 +47,7 @@ for (const passo of passos.split(";").map(x => x.trim()).filter(Boolean)) {
     let r; while (!(r = await js("window.jogo ? 'ok' : (document.getElementById('aviso').hidden ? '' : document.getElementById('aviso').textContent)")) && Date.now() - t0 < 240000) await dorme(0.5);
     console.log("abriu:", r || "TEMPO ESGOTADO", ((Date.now() - t0) / 1000).toFixed(1) + " s,", (baixado / 1048576).toFixed(1) + " MB baixados"); if (r !== "ok") falhou = true;
   }
+  else if (c === "recarregar") { await dorme(2); await cmd("Page.reload"); await dorme(1.5); } // depois use "jogar": o progresso tem de continuar
   else if (c === "wait") await dorme(n[0]);
   else if (c === "shot") { const d = await cmd("Page.captureScreenshot", { format: "jpeg", quality: 85 }); const f = path.join(fotos, modo + "_" + a[0] + ".jpg"); fs.writeFileSync(f, Buffer.from(d.result.data, "base64")); console.log("foto", f); }
   else if (c === "key" || c === "hold") { await tecla("keyDown", a[0]); await dorme(c === "hold" ? n[1] : 0.12); await tecla("keyUp", a[0]); await dorme(0.15); }
