@@ -14,7 +14,8 @@ const srv = http.createServer((q, r) => {
   if (br) h["Content-Encoding"] = "br"; baixado += h["Content-Length"];
   r.writeHead(200, h); fs.createReadStream(f).pipe(r);
 }).listen(0, "127.0.0.1"); await new Promise(r => srv.on("listening", r));
-const url = `http://localhost:${srv.address().port}/` + (modo === "pc" ? "" : "?versao=celular");
+// SITE=https://... testa o site publicado em vez da pasta (aceita link de compartilhamento da Vercel)
+const site = process.env.SITE, url = (site ? new URL("/", site).href : `http://localhost:${srv.address().port}/`) + (modo === "pc" ? "" : "?versao=celular");
 const perfil = fs.mkdtempSync(path.join(os.tmpdir(), "kk-"));
 const chrome = process.env.CHROME || ["C:/Program Files/Google/Chrome/Application/chrome.exe", "/opt/pw-browsers/chromium"].find(fs.existsSync);
 const p = spawn(chrome, ["--headless=new", "--remote-debugging-port=0", "--user-data-dir=" + perfil, "--no-first-run", "--ignore-gpu-blocklist", ...(process.platform === "linux" ? ["--no-sandbox"] : []), "about:blank"], { stdio: ["ignore", "ignore", "pipe"] });
@@ -35,7 +36,8 @@ if (modo !== "pc") {
   await cmd("Emulation.setTouchEmulationEnabled", { enabled: true, maxTouchPoints: 5 });
 }
 await cmd("Emulation.setDeviceMetricsOverride", { width: W, height: H, deviceScaleFactor: modo === "pc" ? 1 : 2.625, mobile: modo !== "pc" });
-await cmd("Page.navigate", { url }); await dorme(1.5);
+if (site) { await cmd("Page.navigate", { url: site }); await dorme(5); } // o link de compartilhamento deixa um cookie
+await cmd("Page.navigate", { url }); await dorme(site ? 4 : 1.5);
 const toque = (type, pts) => cmd("Input.dispatchTouchEvent", { type, touchPoints: pts.map(([x, y], i) => ({ x: x * W, y: y * H, id: i + 1 })) });
 const codigos = { ArrowRight: 39, ArrowLeft: 37, ArrowUp: 38, ArrowDown: 40, Enter: 13, Escape: 27, Space: 32 };
 const tecla = (type, k) => cmd("Input.dispatchKeyEvent", { type, code: k.length === 1 ? "Key" + k.toUpperCase() : k, key: k === "Space" ? " " : k, windowsVirtualKeyCode: codigos[k] || k.toUpperCase().charCodeAt(0) });
