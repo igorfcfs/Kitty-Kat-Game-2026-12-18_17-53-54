@@ -13,7 +13,7 @@ using UnityEngine;
 /// </summary>
 public static class VersaoWeb
 {
-    const string Saida = "Builds/Web", SaidaCelular = "Builds/WebCelular", PastaCelular = "BuildCelular";
+    const string Saida = "Builds/Web", SaidaCelular = "Builds/WebCelular", Guardado = "Library/KittyKatWebCelular";
 
     [MenuItem("Kitty Kat/Navegador/Gerar versão web (computador e celular)")]
     public static void Gerar()
@@ -25,7 +25,9 @@ public static class VersaoWeb
         {
             Configurar();
             // o de computador por último: é ele que fica configurado nas imagens
-            ok = Construir(WebGLTextureSubtarget.ASTC, SaidaCelular) && Construir(WebGLTextureSubtarget.DXT, Saida);
+            ok = Construir(WebGLTextureSubtarget.ASTC, SaidaCelular);
+            if (ok) Guardar();
+            ok = ok && Construir(WebGLTextureSubtarget.DXT, Saida);
             if (ok) Juntar();
         }
         if (Application.isBatchMode) EditorApplication.Exit(ok ? 0 : 1);
@@ -112,19 +114,33 @@ public static class VersaoWeb
         return ok;
     }
 
-    /// <summary>Põe a versão de celular ao lado da de computador e conta à página os nomes dos arquivos.</summary>
+    /// <summary>Guarda a versão de celular fora de Builds: a pasta dela já sumiu durante o segundo build.</summary>
+    static void Guardar()
+    {
+        if (Directory.Exists(Guardado)) Directory.Delete(Guardado, true);
+        FileUtil.CopyFileOrDirectory(SaidaCelular, Guardado);
+    }
+
+    /// <summary>Põe a versão de celular junto da de computador e conta à página os nomes dos arquivos.</summary>
     static void Juntar()
     {
-        FileUtil.CopyFileOrDirectory(SaidaCelular + "/Build", Saida + "/" + PastaCelular);
-        string dados = Regex.Match(File.ReadAllText(SaidaCelular + "/index.html"), @"var PC = (\{.*?\});").Groups[1].Value;
+        // o nome é o hash do conteúdo: arquivo de mesmo nome é igual nas duas versões e vai uma vez só (limite de 100 MB da Vercel)
+        foreach (var f in Directory.GetFiles(Guardado + "/Build"))
+        {
+            string destino = Saida + "/Build/" + Path.GetFileName(f);
+            if (!File.Exists(destino)) File.Copy(f, destino);
+        }
+        string dados = Regex.Match(File.ReadAllText(Guardado + "/index.html"), @"var PC = (\{.*?\});").Groups[1].Value;
         if (dados == "") throw new BuildFailedException("[Web] Não achei os nomes dos arquivos na página da versão de celular.");
+        const string lugar = "var CELULAR = null; /*CELULAR*/";
         string pagina = File.ReadAllText(Saida + "/index.html");
-        pagina = pagina.Replace("var CELULAR = null; /*CELULAR*/", "var CELULAR = " + dados.Replace("\"Build\"", "\"" + PastaCelular + "\"") + ";");
-        if (!pagina.Contains(PastaCelular)) throw new BuildFailedException("[Web] A página não tem o lugar da versão de celular.");
-        File.WriteAllText(Saida + "/index.html", pagina);
+        if (!pagina.Contains(lugar)) throw new BuildFailedException("[Web] A página não tem o lugar da versão de celular.");
+        File.WriteAllText(Saida + "/index.html", pagina.Replace(lugar, "var CELULAR = " + dados + ";"));
         File.Copy("Tools/web/vercel.json", Saida + "/vercel.json", true);
         foreach (var f in Directory.GetFiles(Saida, "*", SearchOption.AllDirectories))
             Debug.Log($"[Web] {new FileInfo(f).Length / 1024,8} KB  {f}");
+        long total = Directory.GetFiles(Saida, "*", SearchOption.AllDirectories).Sum(f => new FileInfo(f).Length);
+        if (total >= 100000000) Debug.LogWarning($"[Web] {total} bytes: passa do limite de 100 MB por envio da Vercel (plano Hobby).");
         Debug.Log("[Web] Pronto: " + Path.GetFullPath(Saida));
     }
 }
