@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>Kitty Kat</title>
+  <meta name="description" content="Ajude a gatinha Kat a salvar a Catland. Jogue no navegador, no computador ou no celular.">
+  <meta name="theme-color" content="#4b2a86">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <link rel="icon" href="TemplateData/icone.png">
+  <link rel="apple-touch-icon" href="TemplateData/icone.png">
+  <link rel="stylesheet" href="TemplateData/estilo.css">
+</head>
+<body>
+  <!-- o jogo fica dentro das margens seguras (recorte da câmera e cantos arredondados) -->
+  <div id="palco"><canvas id="unity-canvas" tabindex="-1"></canvas></div>
+
+  <main id="entrada">
+    <img id="kat" src="TemplateData/kat.jpg" width="192" height="192" alt="Kat, a gatinha de laço rosa">
+    <div id="lado">
+      <h1>Kitty Kat</h1>
+      <div id="acoes">
+        <button id="jogar" type="button">Jogar</button>
+        <a id="apk" href="#" hidden>Baixar para Android</a>
+      </div>
+      <div id="carga" hidden>
+        <div id="trilho" role="progressbar" aria-label="Carregando o jogo" aria-valuemin="0" aria-valuemax="100"><div id="barra"></div></div>
+        <p id="texto-carga">Carregando…</p>
+      </div>
+      <p id="aviso" role="alert" hidden></p>
+      <p id="dica"></p>
+    </div>
+  </main>
+
+  <div id="girar" role="status"><div id="aparelho"></div><p>Vire o celular de lado para jogar</p></div>
+  <button id="tela-cheia" type="button" aria-label="Tela cheia" title="Tela cheia" hidden>
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9V3h6M15 3h6v6M21 15v6h-6M9 21H3v-6"/></svg>
+  </button>
+
+  <script>
+    // Preenchido pelo Unity. O menu "Kitty Kat > Navegador > Gerar versão web" troca CELULAR pela versão com
+    // imagens ASTC (as que os celulares leem direto) e APK pelo arquivo para baixar.
+    var PC = { pasta: "Build", loader: "{{{ LOADER_FILENAME }}}", data: "{{{ DATA_FILENAME }}}", framework: "{{{ FRAMEWORK_FILENAME }}}", code: "{{{ CODE_FILENAME }}}" };
+    var CELULAR = null; /*CELULAR*/
+    var APK = { url: "https://lv5rqa4y6trdlje0.public.blob.vercel-storage.com/KittyKat-MKL7MKL8ipkBvwZDRkYjoubSBFw6O4.apk?download=1", mb: 110 }; /*APK*/
+    var PRODUTO = { companyName: {{{ JSON.stringify(COMPANY_NAME) }}}, productName: {{{ JSON.stringify(PRODUCT_NAME) }}}, productVersion: {{{ JSON.stringify(PRODUCT_VERSION) }}} };
+  </script>
+  <script src="TemplateData/pagina.js"></script>
+</body>
+</html>

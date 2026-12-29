@@ -52,7 +52,11 @@ public class GerenteFase : MonoBehaviour
     void Awake()
     {
         I = this;
+#if UNITY_WEBGL && !UNITY_EDITOR
+        Application.targetFrameRate = -1; // no navegador quem marca o ritmo é a tela
+#else
         Application.targetFrameRate = 60;
+#endif
         Time.timeScale = 1f;
         if (kat == null) kat = FindAnyObjectByType<KatController>();
         if (cam == null) cam = FindAnyObjectByType<CameraKat>();

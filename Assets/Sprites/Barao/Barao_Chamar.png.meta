@@ -141,6 +141,19 @@ TextureImporter:
     buildTarget: WebGL
     maxTextureSize: 4096
     resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 2
+    compressionQuality: 85
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 2
     compressionQuality: 50
@@ -162,7 +175,7 @@ TextureImporter:
         width: 359
         height: 418
       alignment: 9
-      pivot: {x: 0.39610, y: 0.02344}
+      pivot: {x: 0.3961, y: 0.02344}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -206,7 +219,7 @@ TextureImporter:
         width: 364
         height: 405
       alignment: 9
-      pivot: {x: 0.40440, y: 0.02420}
+      pivot: {x: 0.4044, y: 0.0242}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -250,7 +263,7 @@ TextureImporter:
         width: 384
         height: 417
       alignment: 9
-      pivot: {x: 0.38333, y: 0.02350}
+      pivot: {x: 0.38333, y: 0.0235}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -382,7 +395,7 @@ TextureImporter:
         width: 388
         height: 417
       alignment: 9
-      pivot: {x: 0.38196, y: 0.02350}
+      pivot: {x: 0.38196, y: 0.0235}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -448,7 +461,7 @@ TextureImporter:
         width: 360
         height: 419
       alignment: 9
-      pivot: {x: 0.39500, y: 0.02339}
+      pivot: {x: 0.395, y: 0.02339}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -494,3 +507,4 @@ TextureImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

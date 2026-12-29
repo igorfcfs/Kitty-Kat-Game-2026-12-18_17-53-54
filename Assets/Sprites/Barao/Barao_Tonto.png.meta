@@ -147,6 +147,19 @@ TextureImporter:
     buildTarget: WebGL
     maxTextureSize: 4096
     resizeAlgorithm: 0
+    textureFormat: 29
+    textureCompression: 2
+    compressionQuality: 85
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 2
     compressionQuality: 50
@@ -168,7 +181,7 @@ TextureImporter:
         width: 353
         height: 422
       alignment: 9
-      pivot: {x: 0.42550, y: 0.02559}
+      pivot: {x: 0.4255, y: 0.02559}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -234,7 +247,7 @@ TextureImporter:
         width: 363
         height: 425
       alignment: 9
-      pivot: {x: 0.40000, y: 0.02306}
+      pivot: {x: 0.4, y: 0.02306}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -256,7 +269,7 @@ TextureImporter:
         width: 364
         height: 430
       alignment: 9
-      pivot: {x: 0.39890, y: 0.02279}
+      pivot: {x: 0.3989, y: 0.02279}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -278,7 +291,7 @@ TextureImporter:
         width: 363
         height: 434
       alignment: 9
-      pivot: {x: 0.40000, y: 0.02719}
+      pivot: {x: 0.4, y: 0.02719}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -410,7 +423,7 @@ TextureImporter:
         width: 351
         height: 426
       alignment: 9
-      pivot: {x: 0.45926, y: 0.02770}
+      pivot: {x: 0.45926, y: 0.0277}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -498,7 +511,7 @@ TextureImporter:
         width: 363
         height: 421
       alignment: 9
-      pivot: {x: 0.45510, y: 0.02328}
+      pivot: {x: 0.4551, y: 0.02328}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -546,3 +559,4 @@ TextureImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
